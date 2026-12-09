@@ -49,6 +49,18 @@ EXAM_TOPICS = (
 EXAM_WEIGHTS = {(unit, topic): weight for unit, topic, weight in EXAM_TOPICS}
 FILTER_ALL = "All topics (exam weighted)"
 UNITS = ("Unit 1", "Unit 2", "Unit 3", "Unit 4")
+# When a topic still has both bank and slide items, about 80% of draws are bank.
+BANK_DRAW_PROBABILITY = 0.80
+MAX_SLIDE_CHARS = 140
+MAX_TITLE_CHARS = 60
+# Fragments that stop on these words were cut off mid-phrase (a lost line break
+# or a text box that ran out of room).
+DANGLING_ENDINGS = frozenset({
+    "of", "the", "a", "an", "and", "or", "to", "by", "with", "in", "on", "at",
+    "for", "from", "as", "into", "onto", "per", "via", "than", "that", "which",
+    "its", "their", "but", "nor", "if", "is", "are", "was", "were", "be",
+    "this", "these", "those", "it",
+})
 
 # Phrase, weight. Longer, more specific phrases are worth more.
 # A slide is used only when one exam topic clearly wins.
@@ -373,7 +385,7 @@ class QuestionPicker:
 
     A question is not repeated until every question in the current filter has
     been used. Topics are chosen with probability proportional to the exam
-    counts, and each draw is about 70% bank / 30% slide when both exist.
+    counts, and each draw is about 80% bank / 20% slide when both exist.
     """
 
     def __init__(self, bank, slide_questions=None, rng=None):
@@ -431,7 +443,7 @@ class QuestionPicker:
         bank = [question for question in group if question.get("source") != "slide"]
         slides = [question for question in group if question.get("source") == "slide"]
         if bank and slides:
-            pick_from = bank if self.rng.random() < 0.70 else slides
+            pick_from = bank if self.rng.random() < BANK_DRAW_PROBABILITY else slides
         elif bank:
             pick_from = bank
         else:
@@ -460,6 +472,48 @@ def is_junk_text(text: str) -> bool:
     if len(words) < 2:
         return True
     return False
+
+
+def ends_mid_phrase(text: str) -> bool:
+    """True when the text stops on a function word, so a line was cut off."""
+    compact = clean_text(text).rstrip(" .,:;!?'\"-–—")
+    words = re.findall(r"[A-Za-z0-9']+", compact.lower())
+    if not words:
+        return True
+    return words[-1] in DANGLING_ENDINGS
+
+
+def acceptable_option(text: str) -> bool:
+    """A choice students can actually read: short, finished, and not a placeholder."""
+    compact = clean_text(text)
+    if len(compact) < 2 or len(compact) > MAX_SLIDE_CHARS:
+        return False
+    lowered = compact.lower()
+    if "click to add" in lowered:
+        return False
+    if ends_mid_phrase(compact):
+        return False
+    return True
+
+
+def is_quality_slide_text(text: str) -> bool:
+    """Keep a slide sentence only when it is short, complete, and about an exam topic."""
+    compact = clean_text(text)
+    if is_junk_text(compact) or len(compact) > MAX_SLIDE_CHARS:
+        return False
+    if ends_mid_phrase(compact):
+        return False
+    return match_topic(compact) is not None
+
+
+def similar_length(candidate: str, correct: str) -> bool:
+    """Distractors should be within about 50% of the correct answer's length."""
+    correct_len = len(clean_text(correct))
+    candidate_len = len(clean_text(candidate))
+    if correct_len <= 0 or candidate_len <= 0:
+        return False
+    ratio = candidate_len / correct_len
+    return 0.5 <= ratio <= 1.5
 
 
 def _keyword_hit(lowered: str, phrase: str) -> bool:
@@ -494,7 +548,7 @@ def match_topic(text: str):
 
 def split_term_definition(text: str):
     compact = clean_text(text)
-    if is_junk_text(compact) or len(compact) > 280:
+    if not is_quality_slide_text(compact):
         return None
     for separator in (" — ", " – ", " - ", ": "):
         if separator not in compact:
@@ -502,13 +556,13 @@ def split_term_definition(text: str):
         left, right = compact.split(separator, 1)
         term = left.strip(" .:-")
         definition = right.strip()
-        if not (2 <= len(term) <= 60):
+        if not (2 <= len(term) <= 40):
             return None
-        if len(definition) < 8 or len(definition.split()) < 2:
+        if ends_mid_phrase(term) or not acceptable_option(definition):
+            return None
+        if len(definition.split()) < 2:
             return None
         if not re.search(r"[A-Za-z]", term):
-            return None
-        if "click to add" in term.lower() or "click to add" in definition.lower():
             return None
         return term, definition
     return None
@@ -537,11 +591,13 @@ class _SlideQuestionBuilder:
                 number = int(slide.get("number") or 0)
                 for raw in slide.get("fragments") or []:
                     text = clean_text(raw)
-                    if not text or is_junk_text(text) or len(text) > 280:
-                        continue
                     if title and text.lower() == title.lower():
                         continue
-                    topic = match_topic(f"{title}\n{text}")
+                    # The sentence itself has to be about an exam topic. A long
+                    # title must not drag an unrelated paragraph into the quiz.
+                    if not is_quality_slide_text(text):
+                        continue
+                    topic = match_topic(text)
                     if topic is None:
                         continue
                     fragments.append(
@@ -563,6 +619,8 @@ class _SlideQuestionBuilder:
         for fragment, term, definition in pairs:
             distractors = []
             for other, other_term, other_def in pairs:
+                if other.topic == fragment.topic:
+                    continue
                 if other_def.lower() == definition.lower():
                     continue
                 if other_term.lower() == term.lower():
@@ -589,7 +647,11 @@ class _SlideQuestionBuilder:
                 pairs.append((fragment, split[0], split[1]))
         made = []
         for fragment, term, definition in pairs:
-            distractors = [other_term for _f, other_term, _d in pairs if other_term.lower() != term.lower()]
+            distractors = [
+                other_term
+                for other, other_term, _definition in pairs
+                if other.topic != fragment.topic and other_term.lower() != term.lower()
+            ]
             question = self._make(
                 fragment,
                 f"Fill in the blank: _____ — {definition}",
@@ -604,26 +666,26 @@ class _SlideQuestionBuilder:
     def _belongs_questions(self, fragments):
         groups = defaultdict(list)
         for fragment in fragments:
-            if not fragment.title or is_junk_text(fragment.title):
+            title = fragment.title
+            if not title or len(title) > MAX_TITLE_CHARS or is_junk_text(title):
                 continue
-            groups[(fragment.file_name, fragment.slide_number, fragment.title)].append(fragment)
+            if match_topic(title) is None:
+                continue
+            groups[(fragment.file_name, fragment.slide_number, title)].append(fragment)
         made = []
         for (_file_name, _number, title), group in groups.items():
-            topic = match_topic(title) or group[0].topic
+            topic = match_topic(title)
             if topic is None:
                 continue
             correct_fragment = group[0]
             others = []
-            fallback = []
             for fragment in fragments:
-                if fragment.file_name == correct_fragment.file_name and fragment.slide_number == correct_fragment.slide_number:
+                if fragment.topic == topic:
                     continue
                 if fragment.text.lower() == correct_fragment.text.lower():
                     continue
-                fallback.append(fragment.text)
-                if fragment.topic != topic:
-                    others.append(fragment.text)
-            distractors = others or fallback
+                others.append(fragment.text)
+            distractors = others
             question = self._make(
                 correct_fragment,
                 f'Which of the following belongs under "{title}"?',
@@ -669,14 +731,14 @@ class _SlideQuestionBuilder:
 
     def _options(self, correct, distractors):
         correct = clean_text(correct)
-        if not correct:
+        if not acceptable_option(correct):
             return None, None
         chosen = []
         seen = {correct.lower()}
         for candidate in distractors:
             text = clean_text(str(candidate))
             key = text.lower()
-            if not text or key in seen or len(text) > 280:
+            if key in seen or not acceptable_option(text) or not similar_length(text, correct):
                 continue
             seen.add(key)
             chosen.append(text)
@@ -696,6 +758,31 @@ def generate_slide_questions(documents):
         return _SlideQuestionBuilder().build(documents or [])
     except Exception:
         return []
+
+
+def _paragraph_plain_text(paragraph) -> str:
+    """Join every run in a paragraph, and turn a soft line break into a space.
+
+    PowerPoint stores subscripts, superscripts, and line breaks as separate
+    pieces. Reading only paragraph.text drops the breaks, which chops a
+    sentence into a fragment such as "loses 1 molecule of".
+    """
+    try:
+        element = paragraph._p
+    except Exception:
+        return clean_text(getattr(paragraph, "text", "") or "")
+    namespace = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+    parts = []
+    for child in list(element):
+        if child.tag == namespace + "br":
+            parts.append(" ")
+        elif child.tag == namespace + "r":
+            for node in child.iter(namespace + "t"):
+                if node.text:
+                    parts.append(node.text)
+    if parts:
+        return clean_text("".join(parts))
+    return clean_text(getattr(paragraph, "text", "") or "")
 
 
 def _iter_shapes(shapes):
@@ -732,7 +819,19 @@ def extract_pptx(path: Path):
             try:
                 if getattr(shape, "has_table", False):
                     for row in shape.table.rows:
-                        cells = [clean_text(cell.text or "") for cell in row.cells]
+                        cells = []
+                        for cell in row.cells:
+                            bits = []
+                            try:
+                                for paragraph in cell.text_frame.paragraphs:
+                                    piece = _paragraph_plain_text(paragraph)
+                                    if piece:
+                                        bits.append(piece)
+                            except Exception:
+                                fallback = clean_text(cell.text or "")
+                                if fallback:
+                                    bits.append(fallback)
+                            cells.append(clean_text(" ".join(bits)))
                         if len(cells) >= 2 and cells[0] and cells[1] and cells[0] != cells[1]:
                             fragments.append(f"{cells[0]}: {cells[1]}")
                         else:
@@ -743,18 +842,17 @@ def extract_pptx(path: Path):
             try:
                 if getattr(shape, "has_text_frame", False):
                     for paragraph in shape.text_frame.paragraphs:
-                        text = clean_text(paragraph.text or "")
+                        text = _paragraph_plain_text(paragraph)
                         if text:
                             fragments.append(text)
             except Exception:
                 continue
         try:
             if slide.has_notes_slide and slide.notes_slide.notes_text_frame is not None:
-                notes = slide.notes_slide.notes_text_frame.text or ""
-                for line in notes.splitlines():
-                    cleaned = clean_text(line)
-                    if cleaned:
-                        fragments.append(cleaned)
+                for paragraph in slide.notes_slide.notes_text_frame.paragraphs:
+                    text = _paragraph_plain_text(paragraph)
+                    if text:
+                        fragments.append(text)
         except Exception:
             pass
         unique = []
@@ -1013,8 +1111,11 @@ class QuizApp:
         self._anim = None
         self._anim_token = 0
         self._celebrate_until = 0.0
+        self._advance_after = None
         self.canvas = None
         self.bits = []
+        self.topic_box = None
+        self.scores_window = None
 
         try:
             bank = load_question_bank()
@@ -1039,127 +1140,212 @@ class QuizApp:
         root.configure(bg=bg)
         root.title("Domi Quiz")
 
+        # Packed first, side=bottom, so Next stays on screen at 1024x650.
+        bottom = tk.Frame(root, bg="#EDE7F6")
+        bottom.pack(side="bottom", fill="x")
+        self.next_button = tk.Button(
+            bottom, text="Next question", command=self.show_next,
+            font=(self.font, 18, "bold"), bg="#7E57C2", fg="white",
+            activebackground="#5E35B1", activeforeground="white",
+            relief="flat", padx=18, pady=8, cursor="hand2",
+        )
+        self.next_button.pack(side="bottom", fill="x", padx=12, pady=(4, 10))
+        tk.Label(
+            bottom, text="Keys: 1-4 or A-D to answer. Enter or Next for another question.",
+            font=(self.font, 11), bg="#EDE7F6", fg="#6A1B9A", anchor="w",
+        ).pack(side="bottom", fill="x", padx=14)
+        explain_row = tk.Frame(bottom, bg="#EDE7F6")
+        explain_row.pack(side="bottom", fill="x", padx=12, pady=(8, 0))
+        self.explain_box = tk.Text(
+            explain_row, height=3, wrap="word", font=(self.font, 13),
+            bg="#FFFDE7", fg="#263238", relief="flat", padx=8, pady=4, takefocus=False,
+        )
+        explain_scroll = tk.Scrollbar(explain_row, command=self.explain_box.yview)
+        self.explain_box.configure(yscrollcommand=explain_scroll.set, state="disabled")
+        explain_scroll.pack(side="right", fill="y")
+        self.explain_box.pack(side="left", fill="x", expand=True)
+
         header = tk.Frame(root, bg="#5E35B1")
-        header.pack(fill="x")
+        header.pack(side="top", fill="x")
         tk.Label(
-            header, text="Domi Quiz", font=(self.font, 28, "bold"),
+            header, text="Domi Quiz", font=(self.font, 20, "bold"),
             bg="#5E35B1", fg="white",
-        ).pack(side="left", padx=18, pady=(12, 0))
+        ).pack(side="left", padx=14, pady=6)
         tk.Label(
-            header, text="Intro biology final", font=(self.font, 14),
+            header, text="Intro biology final", font=(self.font, 12),
             bg="#5E35B1", fg="#E1BEE7",
-        ).pack(side="left", padx=4, pady=(22, 0))
+        ).pack(side="left", padx=4)
 
         stats = tk.Frame(header, bg="#5E35B1")
-        stats.pack(side="right", padx=18, pady=10)
+        stats.pack(side="right", padx=14, pady=4)
         self.score_var = tk.StringVar(value="Score: 0/0")
         self.streak_var = tk.StringVar(value="Streak: 0")
         self.score_label = tk.Label(
-            stats, textvariable=self.score_var, font=(self.font, 18, "bold"),
+            stats, textvariable=self.score_var, font=(self.font, 15, "bold"),
             bg="#5E35B1", fg="#FFE082",
         )
         self.score_label.pack(anchor="e")
         self.streak_label = tk.Label(
-            stats, textvariable=self.streak_var, font=(self.font, 18, "bold"),
+            stats, textvariable=self.streak_var, font=(self.font, 15, "bold"),
             bg="#5E35B1", fg="white",
         )
         self.streak_label.pack(anchor="e")
 
         controls = tk.Frame(root, bg=bg)
-        controls.pack(fill="x", padx=16, pady=(10, 0))
-        tk.Label(controls, text="Topics", font=(self.font, 14, "bold"), bg=bg, fg="#4527A0").pack(side="left")
+        controls.pack(side="top", fill="x", padx=10, pady=(6, 0))
+        tk.Label(controls, text="Topics", font=(self.font, 12, "bold"), bg=bg, fg="#4527A0").pack(side="left")
         self.filter_var = tk.StringVar(value=FILTER_ALL)
         self.combo = self.ttk.Combobox(
             controls, textvariable=self.filter_var, values=filter_choices(),
-            state="readonly", font=(self.font, 14), width=38,
+            state="readonly", font=(self.font, 12), width=32,
         )
-        self.combo.pack(side="left", padx=8)
+        self.combo.pack(side="left", padx=6)
         self.combo.bind("<<ComboboxSelected>>", self.on_filter)
         tk.Button(
             controls, text="Reload slides", command=self.reload_slides,
-            font=(self.font, 14, "bold"), bg="#FFD54F", fg="#4E342E",
-            activebackground="#FFCA28", relief="flat", padx=12, pady=6, cursor="hand2",
-        ).pack(side="left", padx=8)
-        tk.Label(
-            controls, text="Keys: 1-4 or A-D, Enter for next",
-            font=(self.font, 12), bg=bg, fg="#6A1B9A",
-        ).pack(side="left", padx=8)
+            font=(self.font, 12, "bold"), bg="#FFD54F", fg="#4E342E",
+            activebackground="#FFCA28", relief="flat", padx=8, pady=3, cursor="hand2",
+        ).pack(side="left", padx=4)
+        self.scores_button = tk.Button(
+            controls, text="Show topic scores", command=self.toggle_scores,
+            font=(self.font, 12, "bold"), bg="#B39DDB", fg="#311B92",
+            activebackground="#9575CD", relief="flat", padx=8, pady=3, cursor="hand2",
+        )
+        self.scores_button.pack(side="left", padx=4)
 
         self.status_var = tk.StringVar(value="Looking for lecture slides...")
         self.status_label = tk.Label(
-            root, textvariable=self.status_var, font=(self.font, 12),
+            root, textvariable=self.status_var, font=(self.font, 11),
             bg=bg, fg="#4527A0", anchor="w", justify="left", wraplength=900,
         )
-        self.status_label.pack(fill="x", padx=18, pady=(6, 0))
+        self.status_label.pack(side="top", fill="x", padx=14, pady=(4, 0))
+
+        self.scroll_canvas = tk.Canvas(root, bg=bg, highlightthickness=0)
+        self.scroll_bar = tk.Scrollbar(root, command=self.scroll_canvas.yview)
+        self.scroll_canvas.configure(yscrollcommand=self.scroll_bar.set)
+        self.scroll_bar.pack(side="right", fill="y")
+        self.scroll_canvas.pack(side="top", fill="both", expand=True)
+        self.inner = tk.Frame(self.scroll_canvas, bg=bg)
+        self.inner_window = self.scroll_canvas.create_window((0, 0), window=self.inner, anchor="nw")
+        self.inner.bind("<Configure>", self._sync_scroll)
+        self.scroll_canvas.bind("<Configure>", self._stretch_inner)
+        self.scroll_canvas.bind("<MouseWheel>", self._on_mousewheel)
+        self.scroll_canvas.bind("<Button-4>", self._on_mousewheel)
+        self.scroll_canvas.bind("<Button-5>", self._on_mousewheel)
+        self.inner.bind("<MouseWheel>", self._on_mousewheel)
+        self.inner.bind("<Button-4>", self._on_mousewheel)
+        self.inner.bind("<Button-5>", self._on_mousewheel)
 
         self.meta_var = tk.StringVar(value="")
         self.meta_label = tk.Label(
-            root, textvariable=self.meta_var, font=(self.font, 13, "bold"),
+            self.inner, textvariable=self.meta_var, font=(self.font, 12, "bold"),
             bg=bg, fg="#00897B", anchor="w",
         )
-        self.meta_label.pack(fill="x", padx=18, pady=(8, 0))
+        self.meta_label.pack(fill="x", padx=12, pady=(6, 0))
 
-        self.question_card = tk.Frame(root, bg="white", highlightbackground="#B39DDB", highlightthickness=2)
-        self.question_card.pack(fill="x", padx=16, pady=8)
+        self.question_card = tk.Frame(self.inner, bg="white", highlightbackground="#B39DDB", highlightthickness=2)
+        self.question_card.pack(fill="x", padx=12, pady=6)
         self.question_label = tk.Label(
-            self.question_card, text="", font=(self.font, 22, "bold"),
-            bg="white", fg="#311B92", wraplength=960, justify="left", anchor="w", padx=16, pady=16,
+            self.question_card, text="", font=(self.font, 18, "bold"),
+            bg="white", fg="#311B92", wraplength=900, justify="left", anchor="w", padx=12, pady=10,
         )
         self.question_label.pack(fill="x")
 
         self.buttons = []
         for index in range(4):
             button = tk.Button(
-                root, text="", font=(self.font, 16), anchor="w", justify="left",
-                wraplength=940, bg="#FFFFFF", fg="#1A237E",
+                self.inner, text="", font=(self.font, 14), anchor="w", justify="left",
+                wraplength=880, bg="#FFFFFF", fg="#1A237E",
                 activebackground="#EDE7F6", activeforeground="#1A237E",
-                relief="flat", highlightthickness=2, highlightbackground="#D1C4E9",
-                padx=14, pady=10, cursor="hand2",
+                relief="flat", highlightthickness=1, highlightbackground="#D1C4E9",
+                padx=10, pady=6, cursor="hand2",
                 command=lambda index=index: self.choose(index),
             )
-            button.pack(fill="x", padx=16, pady=4)
+            button.pack(fill="x", padx=12, pady=3)
+            button.bind("<MouseWheel>", self._on_mousewheel)
+            button.bind("<Button-4>", self._on_mousewheel)
+            button.bind("<Button-5>", self._on_mousewheel)
             self.buttons.append(button)
 
-        self.explain_label = tk.Label(
-            root, text="", font=(self.font, 15), bg=bg, fg="#263238",
-            wraplength=960, justify="left", anchor="w",
-        )
-        self.explain_label.pack(fill="x", padx=20, pady=(6, 2))
+    def on_resize(self, event):
+        if event.widget is not self.root:
+            return
+        width = max(280, event.width - 70)
+        self.question_label.configure(wraplength=width)
+        self.status_label.configure(wraplength=max(240, event.width - 28))
+        for button in self.buttons:
+            button.configure(wraplength=max(220, width - 24))
 
-        tk.Button(
-            root, text="Next question", command=self.show_next,
-            font=(self.font, 16, "bold"), bg="#7E57C2", fg="white",
-            activebackground="#5E35B1", activeforeground="white",
-            relief="flat", padx=18, pady=8, cursor="hand2",
-        ).pack(pady=4)
+    def _sync_scroll(self, _event=None):
+        self.scroll_canvas.configure(scrollregion=self.scroll_canvas.bbox("all"))
 
-        topic_frame = tk.Frame(root, bg="#EDE7F6")
-        topic_frame.pack(fill="both", expand=True, padx=16, pady=(4, 12))
+    def _stretch_inner(self, event):
+        self.scroll_canvas.itemconfigure(self.inner_window, width=event.width)
+        self._sync_scroll()
+
+    def _on_mousewheel(self, event):
+        if getattr(event, "num", None) == 4:
+            self.scroll_canvas.yview_scroll(-3, "units")
+        elif getattr(event, "num", None) == 5:
+            self.scroll_canvas.yview_scroll(3, "units")
+        else:
+            self.scroll_canvas.yview_scroll(int(-event.delta / 120) or (-1 if event.delta > 0 else 1), "units")
+        return "break"
+
+    def _set_explanation(self, text: str):
+        self.explain_box.configure(state="normal")
+        self.explain_box.delete("1.0", "end")
+        if text:
+            self.explain_box.insert("1.0", text)
+        self.explain_box.configure(state="disabled")
+
+    def _cancel_advance(self):
+        if self._advance_after is not None:
+            try:
+                self.root.after_cancel(self._advance_after)
+            except Exception:
+                pass
+            self._advance_after = None
+
+    def _auto_advance(self):
+        self._advance_after = None
+        self.show_next()
+
+    def toggle_scores(self):
+        tk = self.tk
+        if self.scores_window is not None:
+            try:
+                if self.scores_window.winfo_exists():
+                    self.scores_window.destroy()
+            except Exception:
+                pass
+            self.scores_window = None
+            self.topic_box = None
+            self.scores_button.configure(text="Show topic scores")
+            return
+        window = tk.Toplevel(self.root)
+        window.title("Topic scores")
+        window.geometry("440x320")
+        window.configure(bg="#EDE7F6")
+        window.transient(self.root)
         tk.Label(
-            topic_frame, text="Topic scores (weakest first)",
-            font=(self.font, 13, "bold"), bg="#EDE7F6", fg="#4A148C",
-        ).pack(anchor="w", padx=8, pady=(6, 0))
-        body = tk.Frame(topic_frame, bg="#EDE7F6")
-        body.pack(fill="both", expand=True, padx=8, pady=6)
+            window, text="Topic scores (weakest first)",
+            font=(self.font, 14, "bold"), bg="#EDE7F6", fg="#4A148C",
+        ).pack(anchor="w", padx=10, pady=(8, 0))
+        body = tk.Frame(window, bg="#EDE7F6")
+        body.pack(fill="both", expand=True, padx=10, pady=8)
         self.topic_box = tk.Text(
-            body, height=6, font=(self.font, 12), bg="#EDE7F6", fg="#311B92",
-            relief="flat", wrap="word",
+            body, height=12, font=(self.font, 12), bg="#EDE7F6", fg="#311B92",
+            relief="flat", wrap="word", takefocus=False,
         )
         scroll = tk.Scrollbar(body, command=self.topic_box.yview)
         self.topic_box.configure(yscrollcommand=scroll.set, state="disabled")
         scroll.pack(side="right", fill="y")
         self.topic_box.pack(side="left", fill="both", expand=True)
+        self.scores_window = window
+        self.scores_button.configure(text="Hide topic scores")
+        window.protocol("WM_DELETE_WINDOW", self.toggle_scores)
         self._refresh_topic_box()
-
-    def on_resize(self, event):
-        if event.widget is not self.root:
-            return
-        width = max(420, event.width - 90)
-        self.question_label.configure(wraplength=width)
-        self.explain_label.configure(wraplength=width)
-        self.status_label.configure(wraplength=max(300, event.width - 40))
-        for button in self.buttons:
-            button.configure(wraplength=max(300, width - 30))
 
     def on_filter(self, _event=None):
         self.picker.set_filter(self.filter_var.get())
@@ -1215,11 +1401,12 @@ class QuizApp:
         self.status_var.set(" ".join(parts))
 
     def show_next(self):
+        self._cancel_advance()
         self._hide_celebration()
         question = self.picker.next_question()
         self.current = question
         self.locked = False
-        self.explain_label.configure(text="")
+        self._set_explanation("")
         if question is None:
             self.meta_var.set("")
             self.question_label.configure(text="No questions in this topic yet. Try All topics, or press Reload slides.")
@@ -1235,6 +1422,8 @@ class QuizApp:
                 bg="#FFFFFF", fg="#1A237E",
                 activebackground="#EDE7F6", activeforeground="#1A237E",
             )
+        self.scroll_canvas.yview_moveto(0)
+        self._sync_scroll()
 
     def choose(self, index: int):
         if self.locked or self.current is None:
@@ -1259,13 +1448,16 @@ class QuizApp:
             else:
                 message = "GOOD JOB DOMI!"
                 burst = 80
-            self.explain_label.configure(text=question["explanation"])
+            self._set_explanation(question["explanation"])
             self._refresh_stats()
             self.celebrate(message, burst)
+            self._cancel_advance()
+            self._advance_after = self.root.after(2000, self._auto_advance)
         else:
             self.streak = 0
+            self._cancel_advance()
             self._mark_buttons(correct_index, index)
-            self.explain_label.configure(text=question["explanation"])
+            self._set_explanation(question["explanation"])
             self._refresh_stats()
 
     def _mark_buttons(self, correct_index, chosen):
@@ -1286,6 +1478,13 @@ class QuizApp:
         self._refresh_topic_box()
 
     def _refresh_topic_box(self):
+        if self.topic_box is None:
+            return
+        try:
+            if not self.topic_box.winfo_exists():
+                return
+        except Exception:
+            return
         rows = []
         for topic, (ok, count) in self.topic_stats.items():
             accuracy = (ok / count) if count else 0
@@ -1308,29 +1507,31 @@ class QuizApp:
 
         self._hide_celebration()
         tk = self.tk
-        self.canvas = tk.Canvas(self.root, height=168, bg="#FFF8E1", highlightthickness=0)
-        self.canvas.pack(fill="x", padx=16, pady=(8, 0), before=self.meta_label)
+        # Overlay the question card. place() does not push the Next button down.
+        self.canvas = tk.Canvas(self.question_card, height=52, bg="#FFF8E1", highlightthickness=0)
+        self.canvas.place(relx=0, rely=0, relwidth=1.0, height=52)
         self.canvas.update_idletasks()
-        width = max(self.canvas.winfo_width(), 640)
+        width = max(self.canvas.winfo_width(), 480)
         self.canvas.create_text(
-            width // 2, 34, text=message,
-            font=(self.font, 32, "bold"), fill="#E65100",
+            width // 2, 26, text=message,
+            font=(self.font, 20, "bold"), fill="#E65100",
         )
         self.bits = []
         colors = ["#FF4081", "#FFD600", "#00E5FF", "#76FF03", "#FF6E40", "#E040FB", "#FFAB00", "#18FFFF", "#F50057"]
         glyphs = ("★", "✦", "✶", "✸", "●")
-        for _ in range(burst):
-            x = self.rng.randint(12, max(13, width - 12))
-            y = self.rng.randint(-80, 16)
-            size = self.rng.randint(14, 28)
+        count = min(burst, 36)
+        for _ in range(count):
+            x = self.rng.randint(8, max(9, width - 8))
+            y = self.rng.randint(-30, 8)
+            size = self.rng.randint(11, 18)
             item = self.canvas.create_text(
                 x, y, text=self.rng.choice(glyphs),
                 fill=self.rng.choice(colors), font=(self.font, size, "bold"),
             )
             self.bits.append({
                 "item": item,
-                "vx": self.rng.uniform(-1.4, 1.4),
-                "vy": self.rng.uniform(2.2, 5.8),
+                "vx": self.rng.uniform(-0.8, 0.8),
+                "vy": self.rng.uniform(1.2, 2.8),
             })
         self._anim_token += 1
         token = self._anim_token
@@ -1348,16 +1549,16 @@ class QuizApp:
             self.bits = []
             self._anim = None
             return
-        width = max(self.canvas.winfo_width(), 640)
-        height = 168
+        width = max(self.canvas.winfo_width(), 480)
+        height = 52
         for bit in self.bits:
             self.canvas.move(bit["item"], bit["vx"], bit["vy"])
             coords = self.canvas.coords(bit["item"])
             if len(coords) < 2:
                 continue
             _x, y = coords
-            if y > height + 16:
-                self.canvas.coords(bit["item"], self.rng.randint(12, max(13, width - 12)), -12)
+            if y > height + 8:
+                self.canvas.coords(bit["item"], self.rng.randint(8, max(9, width - 8)), -8)
         self._anim = self.root.after(30, lambda token=token: self._animate(token))
 
     def _hide_celebration(self):
@@ -1385,8 +1586,8 @@ def main():
         print("Reinstall Python and include tcl/tk, then run this program again.")
         raise SystemExit(1)
     root = tk.Tk()
-    root.geometry("1080x780")
-    root.minsize(800, 600)
+    root.geometry("1024x650")
+    root.minsize(640, 420)
     QuizApp(root)
     root.mainloop()
 

@@ -187,7 +187,7 @@ def test_exam_weight_shows_up_in_a_long_run():
     assert counts["Metric system"] > counts["Bonds"]
 
 
-def test_slide_mix_is_about_70_30_when_both_exist():
+def test_slide_mix_is_about_80_20_when_both_exist():
     picker = domi_quiz.QuestionPicker([], [], random.Random(0))
     group = [
         {"source": "bank", "id": "b"},
@@ -197,8 +197,9 @@ def test_slide_mix_is_about_70_30_when_both_exist():
     for _ in range(2000):
         counts[picker._choose_source(group)["source"]] += 1
     fraction = counts["slide"] / 2000
-    assert 0.25 < fraction < 0.35
-    assert 0.65 < counts["bank"] / 2000 < 0.75
+    assert domi_quiz.BANK_DRAW_PROBABILITY == 0.80
+    assert 0.15 < fraction < 0.25
+    assert 0.75 < counts["bank"] / 2000 < 0.85
 
 
 def test_filtered_pool_uses_every_slide_question_before_repeating():
@@ -338,6 +339,108 @@ def test_bad_files_are_skipped_and_duplicates_are_read_once():
         skipped = " ".join(scan.skipped).lower()
         assert "bad.pptx" in skipped
         assert "old.ppt" in skipped
+    finally:
+        shutil.rmtree(folder, ignore_errors=True)
+
+
+def test_slide_filters_drop_truncated_and_narrative():
+    long_title = "Citric Acid Cycle ... Requires 2 cycles to fully metabolize one glucose molecule"
+    bike = (
+        "When you ride a bike to class you burn fuel and that is a long story about how bicycles "
+        "work and how the chain moves and how the wheels turn and why you should wear a helmet "
+        "every single day before lecture starts."
+    )
+    truncated = "Pyruvic acid loses 1 molecule of"
+    assert len(bike) > 140
+    assert len(long_title) > 60
+    assert domi_quiz.ends_mid_phrase(truncated)
+    assert not domi_quiz.is_quality_slide_text(truncated)
+    assert not domi_quiz.is_quality_slide_text(bike)
+    assert not domi_quiz.acceptable_option(truncated)
+    document = {
+        "file_name": "cycle.pptx",
+        "slides": [
+            {
+                "number": 3,
+                "title": long_title,
+                "fragments": [
+                    truncated,
+                    "The citric acid cycle produces NADH and carbon dioxide in the matrix.",
+                    bike,
+                ],
+            },
+            {
+                "number": 4,
+                "title": "Glycolysis",
+                "fragments": [
+                    "Glycolysis: glucose is split into two pyruvate molecules in the cytoplasm",
+                ],
+            },
+            {
+                "number": 5,
+                "title": "Enzymes",
+                "fragments": [
+                    "Enzyme: a protein that lowers activation energy for one reaction",
+                ],
+            },
+            {
+                "number": 6,
+                "title": "DNA transcription",
+                "fragments": [
+                    "Transcription: RNA polymerase binds the promoter and builds RNA",
+                ],
+            },
+            {
+                "number": 7,
+                "title": "Properties of Water",
+                "fragments": [
+                    "Cohesion: water molecules stick to other water molecules",
+                ],
+            },
+        ],
+    }
+    questions = domi_quiz.generate_slide_questions([document])
+    assert questions, "quality slides should still produce questions"
+    blob = " ".join(
+        question["question"] + " " + " ".join(question["options"]) + " " + question.get("slide_text", "")
+        for question in questions
+    ).lower()
+    assert "pyruvic acid loses 1 molecule of" not in blob
+    assert "bike" not in blob
+    assert "requires 2 cycles" not in blob
+    for question in questions:
+        assert domi_quiz.validate_question(question)
+        if question["question"].lower().startswith("which of the following belongs"):
+            title = question["question"].split('"', 2)[1]
+            assert len(title) <= 60
+        for option in question["options"]:
+            assert len(option) <= 140
+            assert not domi_quiz.ends_mid_phrase(option)
+
+
+def test_soft_line_break_joins_a_paragraph():
+    from lxml import etree
+    from pptx import Presentation
+    from pptx.oxml.ns import qn
+
+    folder = Path(tempfile.mkdtemp(prefix="domiquiz-break-"))
+    try:
+        presentation = Presentation()
+        slide = presentation.slides.add_slide(presentation.slide_layouts[1])
+        slide.shapes.title.text = "Cellular respiration"
+        frame = slide.placeholders[1].text_frame
+        paragraph = frame.paragraphs[0]
+        paragraph.clear()
+        paragraph.add_run().text = "Pyruvic acid loses 1 molecule of"
+        etree.SubElement(paragraph._p, qn("a:br"))
+        paragraph.add_run().text = "carbon dioxide during pyruvate oxidation"
+        path = folder / "break.pptx"
+        presentation.save(str(path))
+        document = domi_quiz.extract_pptx(path)
+        fragments = [piece for item in document["slides"] for piece in item["fragments"]]
+        joined = " ".join(fragments)
+        assert "Pyruvic acid loses 1 molecule of carbon dioxide during pyruvate oxidation" in joined
+        assert not any(piece.lower().rstrip(" .").endswith(" of") for piece in fragments)
     finally:
         shutil.rmtree(folder, ignore_errors=True)
 

@@ -26,4 +26,4 @@ Old `.ppt` files are converted with PowerPoint on Windows. If a file cannot be r
 
 ## Keys
 
-Press **1-4** or **A-D** to answer. Press **Enter** or **Next question** for another question.
+Press **1-4** or **A-D** to answer. A correct answer moves on by itself after the short celebration. A wrong answer stays until you press **Enter** or **Next question**. **Show topic scores** opens a separate window.
