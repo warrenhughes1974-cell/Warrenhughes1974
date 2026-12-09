@@ -1,0 +1,4786 @@
+[
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "Which level of organization is the first one that shows the characteristics of life?",
+    "options": [
+      "the cell",
+      "the atom",
+      "the molecule",
+      "the organelle"
+    ],
+    "correct_index": 0,
+    "explanation": "Atoms, molecules, and organelles are not independently alive, but a cell can carry out the characteristics of life."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "Which list is in the correct order from simplest to most complex?",
+    "options": [
+      "cell, atom, tissue, molecule, organ, organism",
+      "atom, molecule, cell, tissue, organ, organism",
+      "organ, tissue, cell, organism, molecule, atom",
+      "molecule, atom, organ, cell, tissue, organism"
+    ],
+    "correct_index": 1,
+    "explanation": "Each step builds on the one before it: atoms form molecules, cells form tissues, tissues form organs, and organs form an organism."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "A group of similar cells working together is which level?",
+    "options": [
+      "organ",
+      "organelle",
+      "tissue",
+      "organ system"
+    ],
+    "correct_index": 2,
+    "explanation": "A tissue is a group of similar cells that work together, and tissues are what organs are made from."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "The heart is built from muscle, connective tissue, and lining tissue working as one structure. Which level is the heart?",
+    "options": [
+      "a tissue",
+      "an organelle",
+      "an organ system",
+      "an organ"
+    ],
+    "correct_index": 3,
+    "explanation": "An organ is made of more than one tissue and does a job as a single structure, which is what the heart is."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "The heart and the blood vessels work together to move blood. Together they are which level?",
+    "options": [
+      "an organ system",
+      "a tissue",
+      "a single organ",
+      "an organelle"
+    ],
+    "correct_index": 0,
+    "explanation": "An organ system is a group of organs that cooperate, and the heart plus the vessels are the cardiovascular system."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "Which level is smaller than a cell and is not by itself alive?",
+    "options": [
+      "a tissue",
+      "an organelle",
+      "an organ",
+      "an organism"
+    ],
+    "correct_index": 1,
+    "explanation": "Organelles are parts inside a cell, and a cell is the first level that is alive on its own."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "Several organ systems working together make which level?",
+    "options": [
+      "a tissue",
+      "an organelle",
+      "an organism",
+      "a molecule"
+    ],
+    "correct_index": 2,
+    "explanation": "An organism is a whole living individual, built from organ systems that work together."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Levels of organization",
+    "question": "Why is a molecule not the first living level?",
+    "options": [
+      "A molecule is larger than a cell, so it is already an organism.",
+      "Molecules are alive whenever they contain carbon.",
+      "The atom is alive, and forming a molecule removes that property.",
+      "A molecule cannot by itself carry out all the characteristics of life, and a cell can."
+    ],
+    "correct_index": 3,
+    "explanation": "Life begins at the cell, because only a cell performs the whole set of life activities such as metabolism, homeostasis, and reproduction."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "The prefix kilo- means",
+    "options": [
+      "1000 (one thousand)",
+      "100 (one hundred)",
+      "1/100 (one hundredth)",
+      "1/1000 (one thousandth)"
+    ],
+    "correct_index": 0,
+    "explanation": "Kilo- multiplies the base unit by 1000, so a kilometer is 1000 meters and a kilogram is 1000 grams."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "The prefix centi- means",
+    "options": [
+      "1000 (one thousand)",
+      "1/100 (one hundredth)",
+      "100 (one hundred)",
+      "1/1000 (one thousandth)"
+    ],
+    "correct_index": 1,
+    "explanation": "Centi- means one hundredth, so a centimeter is 1/100 of a meter."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "The prefix milli- means",
+    "options": [
+      "1000 (one thousand)",
+      "1/100 (one hundredth)",
+      "1/1000 (one thousandth)",
+      "100 (one hundred)"
+    ],
+    "correct_index": 2,
+    "explanation": "Milli- means one thousandth, so a millimeter is 1/1000 of a meter and a milliliter is 1/1000 of a liter."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "Which unit measures length?",
+    "options": [
+      "liter",
+      "gram",
+      "degree Celsius",
+      "meter"
+    ],
+    "correct_index": 3,
+    "explanation": "The meter is the base unit of length, while the liter measures volume and the gram measures mass."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "Which unit measures mass?",
+    "options": [
+      "gram",
+      "meter",
+      "liter",
+      "degree Celsius"
+    ],
+    "correct_index": 0,
+    "explanation": "The gram is the base unit of mass in the metric staircase used in this class, and a kilogram is 1000 grams."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "Which unit measures volume?",
+    "options": [
+      "meter",
+      "liter",
+      "gram",
+      "degree Celsius"
+    ],
+    "correct_index": 1,
+    "explanation": "The liter is the base unit of volume, so liquid amounts are written in liters or milliliters."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "1 kilometer equals how many meters?",
+    "options": [
+      "100 meters",
+      "10 meters",
+      "1000 meters",
+      "1/1000 meter"
+    ],
+    "correct_index": 2,
+    "explanation": "Kilo- means 1000, so multiplying 1 kilometer by 1000 gives 1000 meters."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "1 centimeter equals what part of a meter?",
+    "options": [
+      "1/10 of a meter",
+      "1/1000 of a meter",
+      "100 meters",
+      "1/100 of a meter"
+    ],
+    "correct_index": 3,
+    "explanation": "Centi- means 1/100, so each centimeter is one hundredth of a meter."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "1 millimeter equals what part of a meter?",
+    "options": [
+      "1/1000 of a meter",
+      "1/100 of a meter",
+      "1/10 of a meter",
+      "1000 meters"
+    ],
+    "correct_index": 0,
+    "explanation": "Milli- means 1/1000, so a millimeter is one thousandth of a meter."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "1 liter equals how many milliliters?",
+    "options": [
+      "100 milliliters",
+      "1000 milliliters",
+      "10 milliliters",
+      "1/1000 milliliter"
+    ],
+    "correct_index": 1,
+    "explanation": "A milliliter is 1/1000 of a liter, so it takes 1000 milliliters to make 1 liter."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "1 kilogram equals how many grams?",
+    "options": [
+      "100 grams",
+      "10 grams",
+      "1000 grams",
+      "1/100 gram"
+    ],
+    "correct_index": 2,
+    "explanation": "Kilo- means 1000, so a kilogram contains 1000 grams."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "A milligram is what part of a gram?",
+    "options": [
+      "1/100 of a gram",
+      "1000 grams",
+      "1/10 of a gram",
+      "1/1000 of a gram"
+    ],
+    "correct_index": 3,
+    "explanation": "Milli- means one thousandth, so a milligram is 1/1000 of a gram."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "Which prefix means one hundredth?",
+    "options": [
+      "centi-",
+      "kilo-",
+      "milli-",
+      "deci-"
+    ],
+    "correct_index": 0,
+    "explanation": "Centi- is 1/100, deci- is 1/10, milli- is 1/1000, and kilo- is 1000."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "Which prefix means one thousand?",
+    "options": [
+      "centi-",
+      "kilo-",
+      "milli-",
+      "deci-"
+    ],
+    "correct_index": 1,
+    "explanation": "Kilo- is the only one of these prefixes that multiplies by 1000 rather than making a fraction."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "Which prefix means one thousandth?",
+    "options": [
+      "centi-",
+      "kilo-",
+      "milli-",
+      "hecto-"
+    ],
+    "correct_index": 2,
+    "explanation": "Milli- means 1/1000, while centi- means 1/100, hecto- means 100, and kilo- means 1000."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Metric system",
+    "question": "A biologist records a solution's volume in milliliters. Milliliters measure",
+    "options": [
+      "length",
+      "mass",
+      "temperature",
+      "volume"
+    ],
+    "correct_index": 3,
+    "explanation": "The liter family measures volume, and milli- only changes the size of that liter unit."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "Which setup correctly converts 2 km into meters?",
+    "options": [
+      "2 km x (1000 m / 1 km)",
+      "2 km x (1 km / 1000 m)",
+      "2 km x (100 m / 1 km)",
+      "2 km x (1 m / 1000 km)"
+    ],
+    "correct_index": 0,
+    "explanation": "The kilometer units cancel, and the factor 1000 m per 1 km is equal to 1, leaving the answer in meters."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "Which setup correctly converts 250 mg into grams?",
+    "options": [
+      "250 mg x (1000 mg / 1 g)",
+      "250 mg x (1 g / 1000 mg)",
+      "250 mg x (1 g / 100 mg)",
+      "250 mg x (1000 g / 1 mg)"
+    ],
+    "correct_index": 1,
+    "explanation": "Milligrams must be on the bottom of the factor so they cancel, and 1000 mg make 1 g."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "In a dimensional-analysis setup, why is a conversion factor written as a fraction?",
+    "options": [
+      "So both units stay in the numerator and are added together",
+      "So the units can be erased without using a real relationship",
+      "So the unwanted unit cancels and the wanted unit remains",
+      "So the original number is always divided by zero"
+    ],
+    "correct_index": 2,
+    "explanation": "A unit in the numerator cancels the same unit in the denominator, which is how the setup changes the unit without changing the amount."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "A conversion factor used in dimensional analysis is equal to",
+    "options": [
+      "0, because the canceled units disappear",
+      "100, because every metric step is 100",
+      "the atomic number of whatever is being measured",
+      "1, because the top and bottom are the same amount in different units"
+    ],
+    "correct_index": 3,
+    "explanation": "Choosing two equal quantities, such as 1000 m and 1 km, makes a factor of 1, so only the unit changes."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "Which setup correctly converts 3.0 L into milliliters?",
+    "options": [
+      "3.0 L x (1000 mL / 1 L)",
+      "3.0 L x (1 L / 1000 mL)",
+      "3.0 L x (100 mL / 1 L)",
+      "3.0 L x (1 mL / 1000 L)"
+    ],
+    "correct_index": 0,
+    "explanation": "Liters cancel, and each liter contributes 1000 mL, so 3.0 L becomes 3000 mL."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "A student who wants centimeters writes 4 m x (1 m / 100 cm). What is wrong with that setup?",
+    "options": [
+      "The factor is correct and the result is 0.04 cm",
+      "The factor is upside down, so meters will not cancel to leave centimeters",
+      "Meters and centimeters cannot be converted",
+      "Centi- means 1000, so the 100 must be replaced by 1"
+    ],
+    "correct_index": 1,
+    "explanation": "The starting unit is meters in the numerator, so meters belong in the denominator, and the correct factor is 100 cm / 1 m."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "Which setup correctly converts 0.5 g into milligrams?",
+    "options": [
+      "0.5 g x (1 mg / 1000 g)",
+      "0.5 g x (100 mg / 1 g)",
+      "0.5 g x (1000 mg / 1 g)",
+      "0.5 g x (1 g / 1000 mg)"
+    ],
+    "correct_index": 2,
+    "explanation": "Grams cancel, and the prefix milli- means there are 1000 mg in each gram."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Dimensional analysis",
+    "question": "To convert 5000 m into kilometers, which factor do you multiply by?",
+    "options": [
+      "1000 m / 1 km",
+      "1 m / 1000 km",
+      "100 km / 1 m",
+      "1 km / 1000 m"
+    ],
+    "correct_index": 3,
+    "explanation": "Meters are in the numerator, so they must be in the denominator of the factor, and 1000 m correspond to 1 km."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "What is the charge of a proton?",
+    "options": [
+      "+1",
+      "-1",
+      "0",
+      "+2"
+    ],
+    "correct_index": 0,
+    "explanation": "A proton has a charge of +1 and is located in the nucleus."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "What is the charge of an electron?",
+    "options": [
+      "+1",
+      "-1",
+      "0",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation": "An electron has a charge of -1 and stays in the electron cloud outside the nucleus."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "What is the charge of a neutron?",
+    "options": [
+      "+1",
+      "-1",
+      "0",
+      "+2"
+    ],
+    "correct_index": 2,
+    "explanation": "A neutron has no charge, and it shares the nucleus with the protons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Where is a proton found in an atom?",
+    "options": [
+      "in the electron cloud",
+      "orbiting far outside the nucleus",
+      "attached to another atom's electrons only",
+      "in the nucleus"
+    ],
+    "correct_index": 3,
+    "explanation": "Protons are packed in the nucleus, which is why the nucleus has a positive charge."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Where is a neutron found in an atom?",
+    "options": [
+      "in the nucleus",
+      "in the electron cloud",
+      "in the valence shell only",
+      "outside the atom as a free ion"
+    ],
+    "correct_index": 0,
+    "explanation": "Neutrons sit in the nucleus with the protons and add mass without adding charge."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Where is an electron found in an atom?",
+    "options": [
+      "in the nucleus with the protons",
+      "in the electron cloud outside the nucleus",
+      "in the nucleus with the neutrons",
+      "only between two nuclei as a bond"
+    ],
+    "correct_index": 1,
+    "explanation": "Electrons occupy shells in the cloud around the nucleus, and their mass is tiny next to a proton or neutron."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Which particle has a mass of about 1 amu and a charge of +1?",
+    "options": [
+      "neutron",
+      "electron",
+      "proton",
+      "valence shell"
+    ],
+    "correct_index": 2,
+    "explanation": "A proton has both a mass of about 1 amu and a +1 charge, while a neutron has about the same mass but no charge."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Which particle has a mass of about 1 amu and a charge of 0?",
+    "options": [
+      "proton",
+      "electron",
+      "cation",
+      "neutron"
+    ],
+    "correct_index": 3,
+    "explanation": "The neutron matches the proton in mass, about 1 amu, but it has no electrical charge."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Which particle has almost no mass compared with a proton?",
+    "options": [
+      "electron",
+      "neutron",
+      "proton",
+      "nucleus"
+    ],
+    "correct_index": 0,
+    "explanation": "An electron's mass is so small that mass number counts only protons and neutrons, not electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Which pair of particles makes up the nucleus?",
+    "options": [
+      "protons and electrons",
+      "protons and neutrons",
+      "neutrons and electrons",
+      "electrons and valence shells"
+    ],
+    "correct_index": 1,
+    "explanation": "The nucleus contains the heavy particles, protons and neutrons, while electrons stay outside it."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "The atomic number of an element equals the number of which particle?",
+    "options": [
+      "neutrons",
+      "electrons in an ion",
+      "protons",
+      "valence shells"
+    ],
+    "correct_index": 2,
+    "explanation": "Atomic number is defined as the proton count, and that count is what makes an atom a particular element."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "In a neutral atom, the number of electrons equals the number of",
+    "options": [
+      "neutrons",
+      "mass number only, ignoring protons",
+      "valence shells",
+      "protons"
+    ],
+    "correct_index": 3,
+    "explanation": "A neutral atom has no overall charge, so each +1 proton is balanced by one -1 electron."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral hydrogen atom have?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "8"
+    ],
+    "correct_index": 0,
+    "explanation": "Hydrogen has 1 electron, and that single electron is in its only shell, so it has 1 valence electron."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral carbon atom have?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation": "A neutral carbon atom has 6 electrons: 2 fill the first shell and the other 4 are the valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral nitrogen atom have?",
+    "options": [
+      "3",
+      "7",
+      "5",
+      "8"
+    ],
+    "correct_index": 2,
+    "explanation": "A neutral nitrogen atom has 7 electrons: 2 fill the first shell and the other 5 are the valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral oxygen atom have?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation": "A neutral oxygen atom has 8 electrons: 2 fill the first shell and the other 6 are the valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral fluorine atom have?",
+    "options": [
+      "7",
+      "1",
+      "5",
+      "9"
+    ],
+    "correct_index": 0,
+    "explanation": "A neutral fluorine atom has 9 electrons: 2 fill the first shell and the other 7 are the valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral neon atom have?",
+    "options": [
+      "0",
+      "8",
+      "2",
+      "10"
+    ],
+    "correct_index": 1,
+    "explanation": "A neutral neon atom has 10 electrons arranged 2 and 8, so the full outer shell still counts as 8 valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral sodium atom have?",
+    "options": [
+      "2",
+      "7",
+      "1",
+      "11"
+    ],
+    "correct_index": 2,
+    "explanation": "A neutral sodium atom has 11 electrons arranged 2, 8, 1, so only 1 electron is in the valence shell."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral magnesium atom have?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "2"
+    ],
+    "correct_index": 3,
+    "explanation": "A neutral magnesium atom has 12 electrons arranged 2, 8, 2, so it has 2 valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral phosphorus atom have?",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "15"
+    ],
+    "correct_index": 0,
+    "explanation": "A neutral phosphorus atom has 15 electrons arranged 2, 8, 5, so it has 5 valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral sulfur atom have?",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "16"
+    ],
+    "correct_index": 1,
+    "explanation": "A neutral sulfur atom has 16 electrons arranged 2, 8, 6, so it has 6 valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral chlorine atom have?",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "17"
+    ],
+    "correct_index": 2,
+    "explanation": "A neutral chlorine atom has 17 electrons arranged 2, 8, 7, so it has 7 valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many valence electrons does a neutral calcium atom have?",
+    "options": [
+      "4",
+      "8",
+      "20",
+      "2"
+    ],
+    "correct_index": 3,
+    "explanation": "In the shell model used in this class, calcium's 20 electrons are arranged 2, 8, 8, 2, so it has 2 valence electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Isotopes of an element have",
+    "options": [
+      "the same number of protons but different numbers of neutrons",
+      "the same number of neutrons but different numbers of protons",
+      "different numbers of protons and the same mass number",
+      "the same mass number but different atomic numbers"
+    ],
+    "correct_index": 0,
+    "explanation": "Protons define the element, so isotopes keep that proton count and differ only in neutrons, which changes the mass number."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Carbon-12 and carbon-14 are isotopes because both atoms have",
+    "options": [
+      "6 neutrons",
+      "6 protons",
+      "8 protons",
+      "14 protons"
+    ],
+    "correct_index": 1,
+    "explanation": "Both are carbon, so both have atomic number 6, which means 6 protons, even though their neutron counts differ."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many neutrons are in carbon-12?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "14"
+    ],
+    "correct_index": 2,
+    "explanation": "Mass number 12 minus atomic number 6 leaves 6 neutrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many neutrons are in carbon-14?",
+    "options": [
+      "6",
+      "14",
+      "12",
+      "8"
+    ],
+    "correct_index": 3,
+    "explanation": "Mass number 14 minus the 6 protons of carbon leaves 8 neutrons, which is what makes it heavier than carbon-12."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Changing only the neutron count of an atom produces",
+    "options": [
+      "an isotope of the same element",
+      "a different element",
+      "a cation",
+      "a new valence shell"
+    ],
+    "correct_index": 0,
+    "explanation": "Neutrons do not change atomic number, so the element stays the same and the atom is an isotope."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Changing the proton count of an atom produces",
+    "options": [
+      "an isotope of the original element",
+      "a different element",
+      "only a different ion of the same element",
+      "a heavier neutron with no other change"
+    ],
+    "correct_index": 1,
+    "explanation": "The proton count is the atomic number, so changing it changes the identity of the element rather than making an isotope."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Hydrogen-1, hydrogen-2, and hydrogen-3 all have",
+    "options": [
+      "1 neutron",
+      "2 protons",
+      "1 proton",
+      "3 protons"
+    ],
+    "correct_index": 2,
+    "explanation": "All three are hydrogen, so each has 1 proton; they differ by having 0, 1, or 2 neutrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How many neutrons are in hydrogen-3?",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correct_index": 3,
+    "explanation": "Hydrogen-3 has mass number 3 and 1 proton, so the neutron count is 3 minus 1, which is 2."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Oxygen-18 has 8 protons. How many neutrons does it have?",
+    "options": [
+      "10",
+      "8",
+      "18",
+      "26"
+    ],
+    "correct_index": 0,
+    "explanation": "Neutrons equal mass number minus protons, and 18 minus 8 is 10."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "The mass number of an atom equals",
+    "options": [
+      "protons plus electrons",
+      "protons plus neutrons",
+      "neutrons only",
+      "electrons minus protons"
+    ],
+    "correct_index": 1,
+    "explanation": "Protons and neutrons each contribute about 1 amu, so together they are the mass number; electrons are not counted."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Which pair are isotopes of each other?",
+    "options": [
+      "carbon-12 and nitrogen-14",
+      "oxygen-16 and nitrogen-16",
+      "carbon-12 and carbon-14",
+      "sodium-23 and magnesium-24"
+    ],
+    "correct_index": 2,
+    "explanation": "Carbon-12 and carbon-14 share 6 protons and differ in neutrons, while the other pairs are different elements."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Isotopes of one element always share the same",
+    "options": [
+      "mass number",
+      "neutron count",
+      "charge, even when one is an ion",
+      "atomic number"
+    ],
+    "correct_index": 3,
+    "explanation": "Atomic number is the proton count, and isotopes are the same element, so that number stays fixed while mass number changes."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "An atom loses one electron and nothing else changes. What is its charge?",
+    "options": [
+      "+1",
+      "-1",
+      "0",
+      "+2"
+    ],
+    "correct_index": 0,
+    "explanation": "The lost electron takes away one negative charge, leaving one extra proton, so the ion is +1."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "An ion with a charge of +1, formed by losing one electron, is called a",
+    "options": [
+      "anion",
+      "cation",
+      "isotope",
+      "neutron"
+    ],
+    "correct_index": 1,
+    "explanation": "A cation is a positive ion, and losing one electron is exactly how a +1 cation forms."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "An atom gains one electron and nothing else changes. What is its charge?",
+    "options": [
+      "+1",
+      "0",
+      "-1",
+      "-2"
+    ],
+    "correct_index": 2,
+    "explanation": "The gained electron adds one negative charge, so the ion is -1."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "An ion with a charge of -1, formed by gaining one electron, is called an",
+    "options": [
+      "cation",
+      "isotope",
+      "proton",
+      "anion"
+    ],
+    "correct_index": 3,
+    "explanation": "An anion is a negative ion, and gaining one electron produces a charge of -1."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "A sodium atom has 11 protons and 10 electrons. What is it?",
+    "options": [
+      "a sodium cation, Na+",
+      "a sodium anion, Na-",
+      "a neutral sodium atom",
+      "an isotope with a charge of 0"
+    ],
+    "correct_index": 0,
+    "explanation": "Eleven positive protons and ten negative electrons leave a charge of +1, and a positive ion is a cation."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "A chlorine atom has 17 protons and 18 electrons. What is it?",
+    "options": [
+      "a chlorine cation, Cl+",
+      "a chloride anion, Cl-",
+      "a neutral chlorine atom",
+      "an isotope called Cl+"
+    ],
+    "correct_index": 1,
+    "explanation": "Eighteen electrons and 17 protons leave a charge of -1, so this is the chloride anion."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Calcium loses two electrons. Which description fits the ion?",
+    "options": [
+      "Ca2-, an anion",
+      "Ca+, a cation from losing one electron",
+      "Ca2+, a cation",
+      "a neutral calcium atom"
+    ],
+    "correct_index": 2,
+    "explanation": "Each lost electron adds one positive charge, so losing two electrons makes Ca2+, and a positive ion is a cation."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "An oxygen atom gains two electrons. Which description fits the ion?",
+    "options": [
+      "a cation with a charge of 2+",
+      "a neutral oxygen atom",
+      "an isotope with two extra neutrons",
+      "an anion with a charge of 2-"
+    ],
+    "correct_index": 3,
+    "explanation": "Two gained electrons add two negative charges, and a negative ion is an anion."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Potassium loses one electron. The resulting ion is",
+    "options": [
+      "K+, a cation",
+      "K-, an anion",
+      "a neutral potassium atom",
+      "an isotope of argon"
+    ],
+    "correct_index": 0,
+    "explanation": "Losing one electron leaves a charge of +1, which is the definition of this cation."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "A cation forms when an atom",
+    "options": [
+      "gains electrons",
+      "loses electrons",
+      "gains neutrons",
+      "loses protons but keeps the same element"
+    ],
+    "correct_index": 1,
+    "explanation": "Electrons are negative, so losing them makes the atom positive, and that positive ion is a cation."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "How does an ion differ from an isotope?",
+    "options": [
+      "An ion differs in neutrons, while an isotope differs in electrons.",
+      "An ion differs in protons, while an isotope differs in protons too.",
+      "An ion differs in electrons, while an isotope differs in neutrons.",
+      "Both names mean the atom gained one proton."
+    ],
+    "correct_index": 2,
+    "explanation": "Charge comes from an imbalance of electrons, whereas isotopes keep the same protons and electrons count pattern and change only neutrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Atoms",
+    "question": "Which statement correctly compares a neutral atom with an ion?",
+    "options": [
+      "A neutral atom has equal protons and neutrons, but an ion has no protons.",
+      "An ion always has the same number of electrons as protons.",
+      "A neutral atom has no electrons, and an ion has no nucleus.",
+      "A neutral atom has equal protons and electrons, but an ion does not."
+    ],
+    "correct_index": 3,
+    "explanation": "Equal proton and electron counts cancel to a charge of zero, and any difference between those counts makes an ion."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows sodium transferring an electron to chlorine, after which Na+ and Cl- attract each other. Which bond is this?",
+    "options": [
+      "an ionic bond",
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 0,
+    "explanation": "The electron was transferred, not shared, and the bond is the attraction between the positive and negative ions."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows two oxygen atoms sharing a pair of electrons equally, with no partial charges. Which bond joins them?",
+    "options": [
+      "an ionic bond",
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 1,
+    "explanation": "Equal sharing between two of the same atom is nonpolar covalent sharing, not a transfer of electrons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows one water molecule. Oxygen pulls the shared electrons closer and is marked partial negative, while each hydrogen is partial positive. Which bond is inside this molecule?",
+    "options": [
+      "an ionic bond",
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 2,
+    "explanation": "The electrons are shared unequally inside the molecule, which creates partial charges and makes each O-H bond polar covalent."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows two neighboring water molecules with a dashed line from a hydrogen of one to the oxygen of the other. Which bond is the dashed line?",
+    "options": [
+      "an ionic bond",
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 3,
+    "explanation": "The dashed line is an attraction between molecules, from a hydrogen already bonded to oxygen toward another oxygen, which is a hydrogen bond."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows two hydrogen atoms sharing one pair of electrons equally. Which bond joins the two atoms?",
+    "options": [
+      "a nonpolar covalent bond",
+      "an ionic bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 0,
+    "explanation": "The electrons are shared, and the two atoms are identical, so the share is equal and the bond is nonpolar covalent."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows methane with carbon-hydrogen bonds and no partial charges, because the electrons are shared almost equally. Which bond is each carbon-hydrogen bond?",
+    "options": [
+      "an ionic bond",
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 1,
+    "explanation": "A C-H bond is treated as nonpolar covalent in this class because the electrons are shared nearly equally and no partial charges form."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows ammonia. Nitrogen pulls the shared electrons away from hydrogen, so nitrogen is partial negative and hydrogen is partial positive. Which bond is each nitrogen-hydrogen bond?",
+    "options": [
+      "an ionic bond",
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond"
+    ],
+    "correct_index": 2,
+    "explanation": "The electrons are still shared, but not equally, so the N-H bond inside the molecule is polar covalent."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Bonds",
+    "question": "A picture shows potassium transferring an electron to fluorine, after which K+ and F- attract. Which bond holds them together?",
+    "options": [
+      "a nonpolar covalent bond",
+      "a polar covalent bond",
+      "a hydrogen bond",
+      "an ionic bond"
+    ],
+    "correct_index": 3,
+    "explanation": "Potassium gave the electron away, and the attraction between the resulting cation and anion is an ionic bond."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "Fill in the blank: The whole number at the top of an element square is the _____.",
+    "options": [
+      "atomic number",
+      "atomic mass",
+      "number of neutrons",
+      "number of bonds the atom must make"
+    ],
+    "correct_index": 0,
+    "explanation": "The top number is the atomic number, and that number is the count of protons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "Fill in the blank: The decimal number at the bottom of an element square is the _____.",
+    "options": [
+      "atomic number",
+      "atomic mass",
+      "number of neutrons",
+      "number of valence electrons"
+    ],
+    "correct_index": 1,
+    "explanation": "The bottom number is the atomic mass, a weighted average of the element's isotopes, not a direct neutron count."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "An element square shows 6 at the top, the symbol C, and 12.01 at the bottom. How many protons does this atom have?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "18"
+    ],
+    "correct_index": 2,
+    "explanation": "The top number is the atomic number, and atomic number equals the number of protons, so carbon has 6."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "That carbon square represents a neutral atom. How many electrons does the atom have?",
+    "options": [
+      "12",
+      "4",
+      "8",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation": "A neutral atom has one electron for each proton, and carbon's atomic number says there are 6 protons."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "Using a mass number of 12 for that carbon atom, how many neutrons does it have?",
+    "options": [
+      "6",
+      "12",
+      "8",
+      "18"
+    ],
+    "correct_index": 0,
+    "explanation": "Neutrons equal mass number minus atomic number, and 12 minus 6 is 6."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "An element square shows 11 at the top, the symbol Na, and 22.99 at the bottom. What is the atomic number?",
+    "options": [
+      "23",
+      "11",
+      "12",
+      "34"
+    ],
+    "correct_index": 1,
+    "explanation": "The whole number at the top of the square is the atomic number, so sodium's atomic number is 11."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "Using a mass number of 23 for that sodium atom, how many neutrons does it have?",
+    "options": [
+      "11",
+      "23",
+      "12",
+      "34"
+    ],
+    "correct_index": 2,
+    "explanation": "Neutrons equal 23 minus the atomic number 11, which is 12."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Periodic chart",
+    "question": "An element square shows 8 at the top, the symbol O, and 16.00 at the bottom. How many electrons are in a neutral oxygen atom?",
+    "options": [
+      "16",
+      "6",
+      "2",
+      "8"
+    ],
+    "correct_index": 3,
+    "explanation": "Neutral oxygen has electrons equal to its atomic number, which is the top number 8; 6 would be the valence count, not the total."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system exchanges oxygen and carbon dioxide with the air?",
+    "options": [
+      "respiratory system",
+      "digestive system",
+      "urinary system",
+      "skeletal system"
+    ],
+    "correct_index": 0,
+    "explanation": "The lungs of the respiratory system take in oxygen and release carbon dioxide."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system transports nutrients, gases, and wastes in the blood?",
+    "options": [
+      "endocrine system",
+      "cardiovascular system",
+      "integumentary system",
+      "skeletal system"
+    ],
+    "correct_index": 1,
+    "explanation": "The heart and blood vessels of the cardiovascular system circulate blood, which carries those materials."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system breaks food down and absorbs nutrients?",
+    "options": [
+      "respiratory system",
+      "lymphatic system",
+      "digestive system",
+      "muscular system"
+    ],
+    "correct_index": 2,
+    "explanation": "Digestion mechanically and chemically breaks food into molecules the body can absorb."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system uses electrical signals for rapid communication?",
+    "options": [
+      "endocrine system",
+      "urinary system",
+      "skeletal system",
+      "nervous system"
+    ],
+    "correct_index": 3,
+    "explanation": "Neurons send fast electrical impulses, which is how the nervous system controls quick responses."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system uses hormones for slower, longer-lasting regulation?",
+    "options": [
+      "endocrine system",
+      "nervous system",
+      "integumentary system",
+      "respiratory system"
+    ],
+    "correct_index": 0,
+    "explanation": "Endocrine glands release hormones into the blood, and those chemical signals last longer than a nerve impulse."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system filters the blood, removes nitrogenous waste, and balances water and salts?",
+    "options": [
+      "digestive system",
+      "urinary system",
+      "respiratory system",
+      "lymphatic system"
+    ],
+    "correct_index": 1,
+    "explanation": "The kidneys of the urinary system filter blood and control how much water and salt are kept or excreted."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system supports the body, protects organs, and produces blood cells?",
+    "options": [
+      "muscular system",
+      "integumentary system",
+      "skeletal system",
+      "endocrine system"
+    ],
+    "correct_index": 2,
+    "explanation": "Bones support and protect, store minerals, and make blood cells in red marrow."
+  },
+  {
+    "unit": "Unit 1",
+    "topic": "Organ systems",
+    "question": "Which system is the outer barrier and helps control body temperature?",
+    "options": [
+      "skeletal system",
+      "urinary system",
+      "lymphatic system",
+      "integumentary system"
+    ],
+    "correct_index": 3,
+    "explanation": "Skin, the main organ of the integumentary system, blocks pathogens and helps the body lose or hold heat."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Water molecules stick to other water molecules. What is that called?",
+    "options": [
+      "cohesion",
+      "adhesion",
+      "hydrolysis",
+      "diffusion"
+    ],
+    "correct_index": 0,
+    "explanation": "Cohesion is attraction between like molecules, here a water molecule hydrogen-bonding to another water molecule."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Water molecules stick to the glass wall of a tube. What is that called?",
+    "options": [
+      "cohesion",
+      "adhesion",
+      "saturation",
+      "osmosis"
+    ],
+    "correct_index": 1,
+    "explanation": "Adhesion is attraction between unlike substances, such as water clinging to glass."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "A water strider walks on a pond because of surface tension. That surface tension comes mainly from",
+    "options": [
+      "adhesion to the air above the pond",
+      "hydrolysis of the water surface",
+      "cohesion",
+      "the water being hydrophobic"
+    ],
+    "correct_index": 2,
+    "explanation": "Hydrogen bonds among the water molecules pull them together, and that cohesion creates the surface film."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "In a plant, water hydrogen-bonds to the cellulose walls of xylem. The attraction to that different substance is",
+    "options": [
+      "cohesion",
+      "a nonpolar covalent bond inside one water molecule",
+      "dehydration synthesis",
+      "adhesion"
+    ],
+    "correct_index": 3,
+    "explanation": "Water is sticking to cellulose, a different material, so this attraction is adhesion."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Table sugar dissolves in water. Sugar is",
+    "options": [
+      "hydrophilic",
+      "hydrophobic",
+      "saturated",
+      "an isotope"
+    ],
+    "correct_index": 0,
+    "explanation": "Hydrophilic means water-loving, and polar sugar interacts with polar water strongly enough to dissolve."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Olive oil does not mix with water. Olive oil is",
+    "options": [
+      "hydrophilic",
+      "hydrophobic",
+      "a salt",
+      "polar"
+    ],
+    "correct_index": 1,
+    "explanation": "Hydrophobic means water-fearing, and nonpolar oil is excluded by water instead of dissolving."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Which substance is hydrophobic?",
+    "options": [
+      "table salt",
+      "glucose",
+      "vegetable oil",
+      "a sodium ion"
+    ],
+    "correct_index": 2,
+    "explanation": "Oil is nonpolar, so it does not form attractions with water, while salt, glucose, and ions do."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Which substance is hydrophilic?",
+    "options": [
+      "cooking oil",
+      "beeswax",
+      "a fatty-acid tail",
+      "table salt"
+    ],
+    "correct_index": 3,
+    "explanation": "Salt is ionic, and water's partial charges surround the ions, which is what hydrophilic substances allow."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Why does water dissolve table salt?",
+    "options": [
+      "Water is polar, so its partial charges attract the charged ions.",
+      "Water is nonpolar, so it shares electrons equally with every ion.",
+      "Salt is hydrophobic, and hydrophobic substances dissolve best in water.",
+      "Water joins the ions by dehydration synthesis."
+    ],
+    "correct_index": 0,
+    "explanation": "The partial negative oxygen faces Na+ and the partial positive hydrogens face Cl-, pulling the crystal apart."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Hydrophobic molecules are usually",
+    "options": [
+      "charged",
+      "nonpolar",
+      "fully ionic",
+      "polar and able to hydrogen-bond with water"
+    ],
+    "correct_index": 1,
+    "explanation": "Nonpolar molecules have no lasting partial charges, so water does not attract them and they stay hydrophobic."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Hydrophilic molecules are usually",
+    "options": [
+      "nonpolar oils",
+      "made only of carbon and hydrogen with no partial charges",
+      "polar or charged",
+      "unable to interact with water"
+    ],
+    "correct_index": 2,
+    "explanation": "Polar molecules and ions can form attractions with water, so water surrounds them and they are hydrophilic."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Cohesion between water molecules is caused by",
+    "options": [
+      "ionic bonds between two oxygen atoms",
+      "peptide bonds",
+      "nonpolar covalent bonds between the waters",
+      "hydrogen bonds"
+    ],
+    "correct_index": 3,
+    "explanation": "A hydrogen on one water is attracted to the oxygen of another water, and that intermolecular attraction is a hydrogen bond."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Fill in the blank: Water sticking to water is _____.",
+    "options": [
+      "cohesion",
+      "adhesion",
+      "hydrolysis",
+      "denaturation"
+    ],
+    "correct_index": 0,
+    "explanation": "The word for water-to-water attraction is cohesion."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Fill in the blank: Water sticking to a different substance is _____.",
+    "options": [
+      "cohesion",
+      "adhesion",
+      "saturation",
+      "transcription"
+    ],
+    "correct_index": 1,
+    "explanation": "The word for water clinging to some other material is adhesion."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "A paper towel soaks up water because water is attracted to the paper. That attraction is",
+    "options": [
+      "cohesion only, with no attraction to the paper",
+      "hydrophobic exclusion",
+      "adhesion",
+      "dehydration synthesis"
+    ],
+    "correct_index": 2,
+    "explanation": "The water is clinging to the fibers of the towel, which are a different substance, so the force is adhesion."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Properties of water",
+    "question": "Water beads into a round drop on a waxed leaf because the water molecules cling to one another. That clinging is",
+    "options": [
+      "adhesion to the wax",
+      "hydrolysis",
+      "the wax being hydrophilic",
+      "cohesion"
+    ],
+    "correct_index": 3,
+    "explanation": "The drop holds its shape because water molecules attract each other by cohesion; wax is hydrophobic, so they do not spread out on it."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "A solution with a pH of 3 is",
+    "options": [
+      "an acid",
+      "a base",
+      "neutral",
+      "a salt"
+    ],
+    "correct_index": 0,
+    "explanation": "Any pH below 7 is acidic, and 3 is well below 7 because the solution has a high hydrogen-ion concentration."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "A solution with a pH of 7 is",
+    "options": [
+      "a strong acid",
+      "neutral",
+      "a strong base",
+      "a salt"
+    ],
+    "correct_index": 1,
+    "explanation": "pH 7 is the neutral point, where the hydrogen-ion and hydroxide-ion concentrations are equal, as in pure water."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "A solution with a pH of 12 is",
+    "options": [
+      "an acid",
+      "neutral",
+      "alkaline (a base)",
+      "a salt"
+    ],
+    "correct_index": 2,
+    "explanation": "A pH above 7 is basic, and alkaline is another word for basic."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Alkaline is another word for",
+    "options": [
+      "acidic",
+      "neutral",
+      "salty",
+      "basic"
+    ],
+    "correct_index": 3,
+    "explanation": "An alkaline solution is a base, with a pH above 7."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Lemon juice has a sour taste and a low pH. It is",
+    "options": [
+      "an acid",
+      "a base",
+      "neutral",
+      "a salt"
+    ],
+    "correct_index": 0,
+    "explanation": "A low pH means a high hydrogen-ion concentration, which is the definition of an acid."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Pure water has a pH of 7. Pure water is",
+    "options": [
+      "a strong acid",
+      "neutral",
+      "a strong base",
+      "a salt"
+    ],
+    "correct_index": 1,
+    "explanation": "Pure water is the reference point for neutral on the pH scale."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Household ammonia has a pH well above 7. Ammonia is",
+    "options": [
+      "an acid",
+      "neutral",
+      "a base (alkaline)",
+      "a salt"
+    ],
+    "correct_index": 2,
+    "explanation": "A pH above 7 means the solution is basic, also called alkaline."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Sodium chloride forms when hydrochloric acid reacts with sodium hydroxide. NaCl in that reaction is",
+    "options": [
+      "an acid",
+      "a base",
+      "pure neutral water",
+      "a salt"
+    ],
+    "correct_index": 3,
+    "explanation": "Neutralization of an acid by a base produces a salt plus water, and NaCl is that salt."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "What does a large change in pH do to a protein?",
+    "options": [
+      "It denatures the protein.",
+      "It copies the protein into RNA.",
+      "It turns the protein into starch.",
+      "It adds fatty acids to the protein."
+    ],
+    "correct_index": 0,
+    "explanation": "A large pH swing breaks the interactions that hold the protein's shape, so the protein unfolds and loses its function."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Denaturing a protein means",
+    "options": [
+      "its amino-acid sequence is copied into DNA",
+      "its shape changes and it stops working properly",
+      "it becomes a carbohydrate",
+      "it gains a cell wall"
+    ],
+    "correct_index": 1,
+    "explanation": "Denaturation disrupts secondary, tertiary, or quaternary shape while the amino-acid chain is still there, and the lost shape means lost function."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Compared with pure water, an acid has a higher concentration of",
+    "options": [
+      "hydroxide ions and a higher pH",
+      "neutrons",
+      "hydrogen ions (H+)",
+      "fatty acids"
+    ],
+    "correct_index": 2,
+    "explanation": "Acids release hydrogen ions, which is why their pH is below 7."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "A base raises the pH of a solution because it",
+    "options": [
+      "adds hydrogen ions the way an acid does",
+      "denatures water into a salt by itself",
+      "removes protons from every atomic nucleus",
+      "decreases the hydrogen-ion concentration"
+    ],
+    "correct_index": 3,
+    "explanation": "Bases either take up H+ or release OH-, and fewer free hydrogen ions means a higher pH."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Which list is in the order acid, neutral, base, salt?",
+    "options": [
+      "vinegar, pure water, ammonia, NaCl",
+      "ammonia, vinegar, pure water, NaCl",
+      "NaCl, ammonia, vinegar, pure water",
+      "pure water, NaCl, vinegar, ammonia"
+    ],
+    "correct_index": 0,
+    "explanation": "Vinegar is acidic, pure water is neutral, ammonia is a base, and NaCl is a salt made by neutralization."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Fill in the blank: A solution with a pH above 7 is _____.",
+    "options": [
+      "an acid",
+      "alkaline (basic)",
+      "neutral",
+      "a salt"
+    ],
+    "correct_index": 1,
+    "explanation": "The basic, or alkaline, range is every pH greater than 7."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Stomach fluid has a pH near 2. That fluid is",
+    "options": [
+      "strongly alkaline",
+      "neutral",
+      "strongly acidic",
+      "a steroid"
+    ],
+    "correct_index": 2,
+    "explanation": "pH 2 is far below 7, so stomach fluid is a strong acid on the pH scale."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "pH",
+    "question": "Blood pH is about 7.4. A large swing away from that pH is dangerous mainly because it",
+    "options": [
+      "turns blood into starch",
+      "copies DNA into glycogen",
+      "converts every protein into a fatty acid",
+      "denatures proteins"
+    ],
+    "correct_index": 3,
+    "explanation": "Enzymes and other blood proteins keep their working shape only near normal pH, and a large pH change denatures them."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "Which reaction joins monomers by removing a molecule of water?",
+    "options": [
+      "dehydration synthesis",
+      "hydrolysis",
+      "denaturation",
+      "diffusion"
+    ],
+    "correct_index": 0,
+    "explanation": "Dehydration synthesis builds a larger molecule and releases water as the new bond forms."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "Which reaction breaks a polymer apart by adding water?",
+    "options": [
+      "dehydration synthesis",
+      "hydrolysis",
+      "transcription",
+      "cohesion"
+    ],
+    "correct_index": 1,
+    "explanation": "Hydrolysis uses a water molecule to split a bond, which is the reverse of dehydration synthesis."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "Building starch from glucose monomers is an example of",
+    "options": [
+      "hydrolysis",
+      "osmosis",
+      "dehydration synthesis",
+      "translation"
+    ],
+    "correct_index": 2,
+    "explanation": "Each new glycosidic bond between glucose units is formed by removing water."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "Digesting a protein into amino acids is an example of",
+    "options": [
+      "dehydration synthesis",
+      "adhesion",
+      "DNA replication",
+      "hydrolysis"
+    ],
+    "correct_index": 3,
+    "explanation": "Digestive enzymes add water across peptide bonds, breaking the protein into amino acids."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "During dehydration synthesis, water is",
+    "options": [
+      "released as a product",
+      "added in order to break the bond",
+      "turned into oxygen gas",
+      "used up as the enzyme"
+    ],
+    "correct_index": 0,
+    "explanation": "The reaction removes an H and an OH from the monomers, and those pieces leave as a water molecule."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "During hydrolysis, water is",
+    "options": [
+      "removed to build a larger molecule",
+      "used to break a bond",
+      "pumped into the intermembrane space",
+      "copied into RNA"
+    ],
+    "correct_index": 1,
+    "explanation": "The atoms from water are added to the two pieces of the broken bond, which is why the polymer falls apart."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "A peptide bond between two amino acids is formed by",
+    "options": [
+      "hydrolysis",
+      "a hydrogen bond only",
+      "dehydration synthesis",
+      "osmosis"
+    ],
+    "correct_index": 2,
+    "explanation": "Joining the amino group of one amino acid to the carboxyl group of another releases water and creates the peptide bond."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Dehydration synthesis and hydrolysis",
+    "question": "Dehydration synthesis is also called",
+    "options": [
+      "hydrolysis",
+      "denaturation",
+      "transcription",
+      "a condensation reaction"
+    ],
+    "correct_index": 3,
+    "explanation": "Condensation is the other name for joining monomers while a small molecule, here water, is released."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Which polysaccharide is the energy-storage form in plants?",
+    "options": [
+      "starch",
+      "cellulose",
+      "chitin",
+      "glycogen"
+    ],
+    "correct_index": 0,
+    "explanation": "Plants store glucose in starch, while glycogen is the animal storage molecule and cellulose and chitin are structural."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Which polysaccharide is the energy-storage form in animals, including liver and muscle?",
+    "options": [
+      "starch",
+      "glycogen",
+      "cellulose",
+      "chitin"
+    ],
+    "correct_index": 1,
+    "explanation": "Animals polymerize glucose into glycogen, which is highly branched so glucose can be released quickly."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Which polysaccharide makes up plant cell walls?",
+    "options": [
+      "starch",
+      "glycogen",
+      "cellulose",
+      "chitin"
+    ],
+    "correct_index": 2,
+    "explanation": "Cellulose is a straight glucose polymer whose beta linkages let chains hydrogen-bond into tough plant cell walls."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Which polysaccharide is found in fungal cell walls and arthropod exoskeletons?",
+    "options": [
+      "starch",
+      "glycogen",
+      "cellulose",
+      "chitin"
+    ],
+    "correct_index": 3,
+    "explanation": "Chitin is the nitrogen-containing structural polysaccharide of fungi and of insect and crustacean exoskeletons."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Which plant polysaccharide is built for structure in cell walls rather than for energy storage?",
+    "options": [
+      "cellulose",
+      "starch",
+      "glycogen",
+      "glucose"
+    ],
+    "correct_index": 0,
+    "explanation": "Starch is the plant storage form, glycogen is animal storage, and cellulose is the structural wall material."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Starch and glycogen are similar because both",
+    "options": [
+      "form the plant cell wall",
+      "store glucose for energy",
+      "form insect exoskeletons",
+      "are steroids with no sugar units"
+    ],
+    "correct_index": 1,
+    "explanation": "Both are glucose polymers used as energy reserves; they differ in which organisms make them and how branched they are."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Potato tubers store energy mainly as which carbohydrate?",
+    "options": [
+      "cellulose",
+      "chitin",
+      "starch",
+      "glycogen"
+    ],
+    "correct_index": 2,
+    "explanation": "A potato is a plant storage organ, and plants store glucose as starch rather than as glycogen."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Carbohydrates",
+    "question": "Which pairing is correct?",
+    "options": [
+      "cellulose — energy storage in human liver",
+      "chitin — energy storage in potato tubers",
+      "starch — the exoskeleton of insects",
+      "glycogen — energy storage in animals"
+    ],
+    "correct_index": 3,
+    "explanation": "Glycogen is the animal storage polysaccharide; cellulose is a plant wall, chitin is structural, and starch is plant storage."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Which lipid does not contain fatty acids?",
+    "options": [
+      "a steroid",
+      "a triglyceride",
+      "a phospholipid",
+      "a wax"
+    ],
+    "correct_index": 0,
+    "explanation": "Steroids are four fused rings, such as cholesterol, and they have no fatty-acid chains, unlike triglycerides, phospholipids, and waxes."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Cholesterol is a steroid. Which statement is true of cholesterol?",
+    "options": [
+      "It is a triglyceride with three fatty acids.",
+      "It does not contain fatty acids.",
+      "It is a polysaccharide of glucose.",
+      "It is a chain of amino acids."
+    ],
+    "correct_index": 1,
+    "explanation": "Cholesterol's structure is four fused carbon rings, so it is grouped with the steroids that lack fatty acids."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "A triglyceride contains",
+    "options": [
+      "four fused rings and no fatty acids",
+      "a phosphate head and no carbon chains",
+      "glycerol and three fatty acids",
+      "only amino acids"
+    ],
+    "correct_index": 2,
+    "explanation": "A dehydration reaction links three fatty acids to one glycerol, which is the definition of a fat or oil."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "A phospholipid contains",
+    "options": [
+      "three fatty acids and no phosphate",
+      "four fused rings and no fatty acids",
+      "a chain of amino acids",
+      "glycerol, two fatty acids, and a phosphate group"
+    ],
+    "correct_index": 3,
+    "explanation": "One of the three positions on glycerol carries phosphate instead of a third fatty acid, which makes the molecule a phospholipid."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "A fatty-acid chain is straight and has only single bonds between its carbons. That fatty acid is",
+    "options": [
+      "saturated",
+      "unsaturated",
+      "a steroid",
+      "a nucleotide"
+    ],
+    "correct_index": 0,
+    "explanation": "With only single carbon-carbon bonds, the chain holds the maximum number of hydrogens and can lie straight, which is saturation."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "A fatty-acid chain is bent and has a carbon-carbon double bond. That fatty acid is",
+    "options": [
+      "saturated",
+      "unsaturated",
+      "a steroid",
+      "hydrophilic along the whole tail"
+    ],
+    "correct_index": 1,
+    "explanation": "A carbon-carbon double bond means the chain is not full of hydrogens, and the usual cis bond puts a kink in the tail."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Butter is solid at room temperature, and its fatty acids have no carbon-carbon double bonds. Those fatty acids are",
+    "options": [
+      "unsaturated",
+      "steroids",
+      "saturated",
+      "nucleic acids"
+    ],
+    "correct_index": 2,
+    "explanation": "Straight saturated tails pack tightly together, which is why fats rich in them are solid at room temperature."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Olive oil is liquid at room temperature, and its fatty acids have double bonds. Those fatty acids are",
+    "options": [
+      "saturated",
+      "steroids",
+      "polysaccharides",
+      "unsaturated"
+    ],
+    "correct_index": 3,
+    "explanation": "The kinks from double bonds keep the chains from packing tightly, so unsaturated fats are usually liquid oils."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Saturated fatty acids are called saturated because",
+    "options": [
+      "their carbons hold as many hydrogen atoms as possible",
+      "they contain double bonds and fewer hydrogens",
+      "they are four-ring steroids",
+      "they dissolve easily in water"
+    ],
+    "correct_index": 0,
+    "explanation": "Every carbon-carbon connection is a single bond, so no more hydrogen can be added."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "An unsaturated fatty acid has",
+    "options": [
+      "only single bonds between its carbons",
+      "one or more carbon-carbon double bonds",
+      "no carbon atoms at all",
+      "a phosphate in place of the hydrocarbon chain"
+    ],
+    "correct_index": 1,
+    "explanation": "Each double bond replaces a pair of hydrogens, so the fatty acid is not saturated with hydrogen."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Which described structure is an unsaturated fatty acid?",
+    "options": [
+      "a straight chain with only single carbon-carbon bonds",
+      "four fused rings",
+      "a kinked chain with a double bond between two carbons",
+      "a phosphate head with no tail"
+    ],
+    "correct_index": 2,
+    "explanation": "The double bond creates the kink that identifies an unsaturated fatty acid in a drawing."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Which described structure is a saturated fatty acid?",
+    "options": [
+      "a bent chain with a carbon-carbon double bond",
+      "four fused rings",
+      "a double helix",
+      "a straight chain with only single bonds between carbons"
+    ],
+    "correct_index": 3,
+    "explanation": "No double bond means the chain is straight and fully loaded with hydrogen, which is the saturated structure."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "The carbon skeleton of a steroid is",
+    "options": [
+      "four fused rings",
+      "a long fatty-acid chain",
+      "a glycerol with three fatty-acid chains",
+      "a polysaccharide"
+    ],
+    "correct_index": 0,
+    "explanation": "That four-ring skeleton is why steroids, including cholesterol and the steroid hormones, do not contain fatty acids."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Testosterone and estrogen are",
+    "options": [
+      "triglycerides",
+      "steroid hormones",
+      "storage polysaccharides",
+      "nucleic acids"
+    ],
+    "correct_index": 1,
+    "explanation": "Both are built from the four-ring steroid skeleton, so neither one is a fat made of fatty acids."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Which of these contains fatty acids?",
+    "options": [
+      "cholesterol",
+      "estrogen",
+      "a triglyceride",
+      "testosterone"
+    ],
+    "correct_index": 2,
+    "explanation": "A triglyceride is glycerol plus three fatty acids, while cholesterol, estrogen, and testosterone are steroids without fatty-acid chains."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Lipids",
+    "question": "Which statement is true?",
+    "options": [
+      "Steroids are made of three fatty acids.",
+      "Unsaturated fats have no carbon-carbon double bonds.",
+      "Saturated fats are bent by carbon-carbon double bonds.",
+      "Steroids do not contain fatty acids, but triglycerides do."
+    ],
+    "correct_index": 3,
+    "explanation": "The steroid ring structure has no fatty-acid tails, whereas a triglyceride is defined by its three fatty acids."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Primary structure of a protein is",
+    "options": [
+      "the sequence of amino acids",
+      "alpha helices and beta sheets",
+      "the 3D shape of one folded chain",
+      "several separate chains packed together"
+    ],
+    "correct_index": 0,
+    "explanation": "Primary structure is the order of amino acids joined by peptide bonds, and that order determines the higher levels."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Secondary structure includes",
+    "options": [
+      "only the amino-acid sequence with no folding",
+      "alpha helices and beta pleated sheets",
+      "two or more separate polypeptide chains",
+      "the plasma membrane"
+    ],
+    "correct_index": 1,
+    "explanation": "Local folding of the backbone into helices and sheets is secondary structure."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Secondary structure is held together mainly by",
+    "options": [
+      "peptide bonds between R groups",
+      "ionic bonds between whole cells",
+      "hydrogen bonds between atoms of the polypeptide backbone",
+      "bonds between fatty acids"
+    ],
+    "correct_index": 2,
+    "explanation": "The hydrogen bonds form between backbone C=O and N-H groups, not between the side chains that drive tertiary structure."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Tertiary structure is",
+    "options": [
+      "the amino-acid sequence",
+      "only one local alpha helix",
+      "the assembly of several separate chains",
+      "the overall three-dimensional shape of one polypeptide"
+    ],
+    "correct_index": 3,
+    "explanation": "Side-chain interactions fold the whole chain into one 3D shape, and that shape is tertiary structure."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Quaternary structure is",
+    "options": [
+      "the way two or more polypeptide chains fit together",
+      "the amino-acid sequence",
+      "a single alpha helix",
+      "the polar bond inside one water molecule"
+    ],
+    "correct_index": 0,
+    "explanation": "Quaternary structure exists only when a working protein is built from more than one polypeptide."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Hemoglobin has four polypeptide chains. That feature is which level of structure?",
+    "options": [
+      "primary only",
+      "quaternary",
+      "secondary only",
+      "not a real level of protein structure"
+    ],
+    "correct_index": 1,
+    "explanation": "Any arrangement of multiple polypeptides, including hemoglobin's four subunits, is quaternary structure."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Myoglobin has one polypeptide chain folded into a working shape. Its highest level of structure is",
+    "options": [
+      "quaternary",
+      "only primary, with no folding",
+      "tertiary",
+      "a sugar polymer"
+    ],
+    "correct_index": 2,
+    "explanation": "A single folded chain has tertiary structure, and quaternary structure requires at least a second chain."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Proteins",
+    "question": "Which list names the four levels of protein structure in order?",
+    "options": [
+      "quaternary, tertiary, secondary, primary",
+      "secondary, primary, quaternary, tertiary",
+      "primary, quaternary, secondary, tertiary",
+      "primary, secondary, tertiary, quaternary"
+    ],
+    "correct_index": 3,
+    "explanation": "The sequence comes first, then local folding, then the whole-chain fold, and then the joining of chains if there is more than one."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "The sugar in DNA is",
+    "options": [
+      "deoxyribose",
+      "ribose",
+      "glucose",
+      "sucrose"
+    ],
+    "correct_index": 0,
+    "explanation": "DNA is deoxyribonucleic acid, and the sugar in each of its nucleotides is deoxyribose."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "The sugar in RNA is",
+    "options": [
+      "deoxyribose",
+      "ribose",
+      "glucose",
+      "cellulose"
+    ],
+    "correct_index": 1,
+    "explanation": "RNA nucleotides contain ribose, which has one more oxygen on the sugar than deoxyribose."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Which base is found in DNA but not in RNA?",
+    "options": [
+      "uracil",
+      "adenine",
+      "thymine",
+      "guanine"
+    ],
+    "correct_index": 2,
+    "explanation": "DNA uses thymine, and RNA replaces that base with uracil; adenine and guanine occur in both."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Which base is found in RNA but not in DNA?",
+    "options": [
+      "thymine",
+      "cytosine",
+      "adenine",
+      "uracil"
+    ],
+    "correct_index": 3,
+    "explanation": "Uracil is the RNA base that pairs with adenine where thymine would be used in DNA."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "DNA is usually",
+    "options": [
+      "double stranded",
+      "single stranded",
+      "a chain of amino acids",
+      "a steroid"
+    ],
+    "correct_index": 0,
+    "explanation": "Two complementary DNA strands wind into a double helix, held by base pairing."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "RNA is usually",
+    "options": [
+      "a double helix with thymine",
+      "single stranded",
+      "a chain of fatty acids",
+      "a polysaccharide"
+    ],
+    "correct_index": 1,
+    "explanation": "RNA is normally a single strand, even though parts of it can fold and pair with themselves."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "In DNA, adenine pairs with",
+    "options": [
+      "uracil",
+      "guanine",
+      "thymine",
+      "cytosine"
+    ],
+    "correct_index": 2,
+    "explanation": "DNA base pairing is A with T and G with C; uracil is not a DNA base."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "In RNA, adenine pairs with",
+    "options": [
+      "thymine",
+      "cytosine",
+      "guanine",
+      "uracil"
+    ],
+    "correct_index": 3,
+    "explanation": "RNA has no thymine, so adenine pairs with uracil instead."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "In both DNA and RNA, guanine pairs with",
+    "options": [
+      "cytosine",
+      "adenine",
+      "thymine",
+      "uracil"
+    ],
+    "correct_index": 0,
+    "explanation": "The G-C pair is the same in both nucleic acids; only the A partner changes from T in DNA to U in RNA."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Which comparison is correct?",
+    "options": [
+      "DNA has ribose and uracil; RNA has deoxyribose and thymine.",
+      "DNA has deoxyribose, thymine, and two strands; RNA has ribose, uracil, and one strand.",
+      "DNA is single stranded, and RNA is always a double helix with thymine.",
+      "DNA contains uracil wherever RNA contains thymine."
+    ],
+    "correct_index": 1,
+    "explanation": "Those three differences — sugar, the T versus U base, and two strands versus one — are the standard DNA-versus-RNA comparison."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "A nucleotide is made of",
+    "options": [
+      "an amino acid and a fatty acid",
+      "glycerol and three fatty acids",
+      "a sugar, a phosphate group, and a nitrogenous base",
+      "only a sugar and an amino acid"
+    ],
+    "correct_index": 2,
+    "explanation": "Every DNA or RNA building block has those three parts, and the sugar and base depend on whether it is DNA or RNA."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Which bases occur in BOTH DNA and RNA?",
+    "options": [
+      "thymine and uracil together",
+      "thymine but not adenine",
+      "uracil but not guanine",
+      "adenine, cytosine, and guanine"
+    ],
+    "correct_index": 3,
+    "explanation": "A, C, and G are shared; thymine is DNA-only and uracil is RNA-only."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Uracil takes the place of which DNA base?",
+    "options": [
+      "thymine",
+      "adenine",
+      "guanine",
+      "deoxyribose"
+    ],
+    "correct_index": 0,
+    "explanation": "Both thymine and uracil pair with adenine, and RNA uses uracil in the role thymine has in DNA."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "The two strands of a DNA double helix are held together by",
+    "options": [
+      "peptide bonds",
+      "hydrogen bonds between the bases",
+      "ionic bonds between the sugars",
+      "fatty-acid tails"
+    ],
+    "correct_index": 1,
+    "explanation": "A-T pairs share two hydrogen bonds and G-C pairs share three, which holds the complementary strands together."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Which molecule stores genetic information in a cell's chromosomes?",
+    "options": [
+      "a triglyceride",
+      "starch",
+      "DNA",
+      "cholesterol"
+    ],
+    "correct_index": 2,
+    "explanation": "Chromosomes are DNA plus proteins, and the base sequence of the DNA is the stored genetic information."
+  },
+  {
+    "unit": "Unit 2",
+    "topic": "Nucleic acids",
+    "question": "Fill in the blank: RNA contains the sugar _____ and the base uracil.",
+    "options": [
+      "deoxyribose",
+      "glucose",
+      "glycogen",
+      "ribose"
+    ],
+    "correct_index": 3,
+    "explanation": "Ribose is the RNA sugar, and uracil is the base RNA uses instead of thymine."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Simple diffusion is the movement of a substance",
+    "options": [
+      "from high to low concentration, with no transport protein and no ATP",
+      "against its gradient, using ATP and a pump",
+      "through a protein and using ATP",
+      "only uphill, and only through a channel"
+    ],
+    "correct_index": 0,
+    "explanation": "Simple diffusion is passive: molecules spread from high to low concentration straight through the membrane, with no protein and no energy cost."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Facilitated diffusion is the movement of a substance",
+    "options": [
+      "from low to high concentration using ATP",
+      "from high to low concentration through a membrane protein, with no ATP",
+      "straight through the phospholipids against the gradient",
+      "only when the cell spends ATP to pump it uphill"
+    ],
+    "correct_index": 1,
+    "explanation": "Facilitated diffusion still follows the gradient, so it is passive, but the substance needs a channel or carrier to cross."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Simple diffusion and facilitated diffusion are both",
+    "options": [
+      "forms of active transport",
+      "ways to move substances only against a gradient",
+      "passive, so they do not use ATP",
+      "reactions that build polymers"
+    ],
+    "correct_index": 2,
+    "explanation": "Passive transport never spends ATP, and both of these processes move substances downhill."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Oxygen crosses the membrane down its gradient with no protein. This is",
+    "options": [
+      "facilitated diffusion",
+      "active transport",
+      "osmosis through a pump",
+      "simple diffusion"
+    ],
+    "correct_index": 3,
+    "explanation": "Oxygen is small and nonpolar, so it slips between the phospholipids from high to low concentration without help."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Carbon dioxide leaves a cell by slipping between phospholipids down its gradient. This is",
+    "options": [
+      "simple diffusion",
+      "facilitated diffusion",
+      "active transport",
+      "translation"
+    ],
+    "correct_index": 0,
+    "explanation": "Like oxygen, carbon dioxide is small and nonpolar, so its downhill path across the bilayer is simple diffusion."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Glucose moves down its gradient through a carrier protein. This is",
+    "options": [
+      "simple diffusion",
+      "facilitated diffusion",
+      "active transport",
+      "dehydration synthesis"
+    ],
+    "correct_index": 1,
+    "explanation": "Glucose is too polar to cross the bilayer alone, but the carrier lets it move downhill without ATP."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Sodium ions move down their gradient through an ion channel. This is",
+    "options": [
+      "simple diffusion",
+      "active transport",
+      "facilitated diffusion",
+      "osmosis"
+    ],
+    "correct_index": 2,
+    "explanation": "Ions cannot cross the oily bilayer by themselves, and a channel that lets them follow their gradient is facilitated diffusion."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Which statement is true of facilitated diffusion?",
+    "options": [
+      "It needs ATP and moves substances against the gradient.",
+      "It never uses a protein.",
+      "It is how oxygen usually crosses the membrane.",
+      "It needs a membrane protein, but it does not need ATP."
+    ],
+    "correct_index": 3,
+    "explanation": "The protein is the 'facilitated' part, and the lack of ATP is what keeps it passive rather than active."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Simple diffusion across the membrane works readily for",
+    "options": [
+      "small nonpolar molecules such as oxygen and carbon dioxide",
+      "starch and other large polar polymers",
+      "ions that must use a pump to go uphill",
+      "proteins being secreted by exocytosis"
+    ],
+    "correct_index": 0,
+    "explanation": "Small nonpolar molecules dissolve in the lipid interior and pass through; large, polar, or charged substances do not."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Facilitated diffusion moves substances",
+    "options": [
+      "only against their gradient",
+      "down their concentration gradient",
+      "only when ATP is hydrolyzed",
+      "from low concentration to high concentration"
+    ],
+    "correct_index": 1,
+    "explanation": "The gradient supplies the direction, which is why facilitated diffusion does not need cellular energy."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "A pump moves sodium out of the cell against its gradient and uses ATP. This is",
+    "options": [
+      "simple diffusion",
+      "facilitated diffusion",
+      "active transport",
+      "osmosis"
+    ],
+    "correct_index": 2,
+    "explanation": "Moving uphill costs ATP, so a pump is active transport, not either kind of passive diffusion."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Which process does NOT require a transport protein?",
+    "options": [
+      "facilitated diffusion of glucose",
+      "an ion moving through a channel",
+      "the sodium-potassium pump",
+      "simple diffusion of oxygen"
+    ],
+    "correct_index": 3,
+    "explanation": "Oxygen passes directly through the phospholipids, while glucose, channel ions, and the sodium-potassium pump all need proteins."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Osmosis is",
+    "options": [
+      "the diffusion of water",
+      "the pumping of sodium using ATP",
+      "the building of a polypeptide",
+      "facilitated diffusion of glucose"
+    ],
+    "correct_index": 0,
+    "explanation": "Osmosis is water moving down its own concentration gradient, a special case of diffusion."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Which example is simple diffusion?",
+    "options": [
+      "glucose entering through a carrier down its gradient",
+      "oxygen moving from lung air into blood down its gradient",
+      "sodium being pumped out using ATP",
+      "potassium moving through a channel down its gradient"
+    ],
+    "correct_index": 1,
+    "explanation": "Oxygen needs no protein, while the glucose carrier and the potassium channel are facilitated diffusion and the sodium pump is active."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Which example is facilitated diffusion?",
+    "options": [
+      "oxygen crossing the phospholipids with no protein",
+      "sodium being pumped against its gradient with ATP",
+      "glucose entering a cell through a carrier protein down its gradient",
+      "a steroid being assembled in the smooth ER"
+    ],
+    "correct_index": 2,
+    "explanation": "The carrier protein and the downhill direction together are facilitated diffusion."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell transport",
+    "question": "Channel proteins and carrier proteins are both used in",
+    "options": [
+      "simple diffusion of oxygen",
+      "forming peptide bonds",
+      "copying DNA",
+      "facilitated diffusion"
+    ],
+    "correct_index": 3,
+    "explanation": "Both protein types let a specific substance cross down its gradient, which is facilitated diffusion."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle houses the chromosomes and directs a eukaryotic cell?",
+    "options": [
+      "nucleus",
+      "ribosome",
+      "Golgi apparatus",
+      "lysosome"
+    ],
+    "correct_index": 0,
+    "explanation": "The nuclear envelope encloses the chromosomes, and the nucleus controls the cell by controlling which genes are used."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which structure links amino acids into a polypeptide?",
+    "options": [
+      "Golgi apparatus",
+      "ribosome",
+      "lysosome",
+      "smooth ER"
+    ],
+    "correct_index": 1,
+    "explanation": "The ribosome is the site of protein synthesis; the rough ER only holds some of those ribosomes."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle makes most of the ATP used by an animal cell?",
+    "options": [
+      "nucleus",
+      "Golgi apparatus",
+      "mitochondrion",
+      "lysosome"
+    ],
+    "correct_index": 2,
+    "explanation": "The mitochondrion runs the citric acid cycle and the electron transport chain, which produce most of the cell's ATP."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle is the site of photosynthesis?",
+    "options": [
+      "mitochondrion",
+      "ribosome",
+      "lysosome",
+      "chloroplast"
+    ],
+    "correct_index": 3,
+    "explanation": "Chloroplasts capture light and build sugar; mitochondria break fuel down and do not photosynthesize."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle modifies proteins, sorts them, and ships them in vesicles?",
+    "options": [
+      "Golgi apparatus",
+      "ribosome",
+      "lysosome",
+      "nucleolus"
+    ],
+    "correct_index": 0,
+    "explanation": "The Golgi receives proteins from the rough ER, finishes modifying them, and packages them for delivery."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle is studded with ribosomes and helps make proteins that will be secreted?",
+    "options": [
+      "smooth ER",
+      "rough ER",
+      "Golgi apparatus",
+      "lysosome"
+    ],
+    "correct_index": 1,
+    "explanation": "The bound ribosomes make the polypeptides, and the rough ER folds and processes proteins headed for secretion or membranes."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle lacks ribosomes, makes lipids, and helps detoxify drugs?",
+    "options": [
+      "rough ER",
+      "ribosome",
+      "smooth ER",
+      "nucleolus"
+    ],
+    "correct_index": 2,
+    "explanation": "Without ribosomes the smooth ER does not make proteins; its enzymes synthesize lipids and detoxify substances."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle contains hydrolytic enzymes that digest macromolecules and worn-out organelles?",
+    "options": [
+      "ribosome",
+      "chloroplast",
+      "nucleolus",
+      "lysosome"
+    ],
+    "correct_index": 3,
+    "explanation": "Lysosomal enzymes work best in an acidic interior and break down material the cell engulfs or no longer needs."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which structure assembles ribosomal subunits?",
+    "options": [
+      "nucleolus",
+      "lysosome",
+      "Golgi apparatus",
+      "mitochondrion"
+    ],
+    "correct_index": 0,
+    "explanation": "The nucleolus, inside the nucleus, builds ribosomal subunits from ribosomal RNA and proteins."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which structure stores water and helps a plant cell stay firm?",
+    "options": [
+      "the ribosome",
+      "the large central vacuole",
+      "the nucleolus",
+      "the lysosome"
+    ],
+    "correct_index": 1,
+    "explanation": "The central vacuole holds water and pushes the cytoplasm against the cell wall, which keeps the plant cell turgid."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Cristae are folds of the inner membrane of which organelle?",
+    "options": [
+      "chloroplast",
+      "Golgi apparatus",
+      "mitochondrion",
+      "nucleus"
+    ],
+    "correct_index": 2,
+    "explanation": "Folding the inner mitochondrial membrane into cristae increases the surface that holds the electron transport chain."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which description fits the Golgi apparatus?",
+    "options": [
+      "a network covered with ribosomes",
+      "a sac of digestive enzymes",
+      "the site where ribosome subunits are built",
+      "a stack of flattened membrane sacs that packages proteins"
+    ],
+    "correct_index": 3,
+    "explanation": "The stacked sacs receive vesicles, modify the cargo, and bud off new vesicles for shipping."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "A membrane covered with ribosomes is the clue for which organelle?",
+    "options": [
+      "rough ER",
+      "smooth ER",
+      "Golgi apparatus",
+      "lysosome"
+    ],
+    "correct_index": 0,
+    "explanation": "Ribosomes on the cytosolic face are what make endoplasmic reticulum rough; smooth ER has none."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Chlorophyll is found in which organelle?",
+    "options": [
+      "mitochondrion",
+      "chloroplast",
+      "ribosome",
+      "lysosome"
+    ],
+    "correct_index": 1,
+    "explanation": "Chlorophyll sits in the thylakoid membranes of the chloroplast, where it absorbs light for photosynthesis."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which organelle contains the enzymes of the citric acid cycle in its matrix?",
+    "options": [
+      "chloroplast",
+      "nucleus",
+      "mitochondrion",
+      "rough ER"
+    ],
+    "correct_index": 2,
+    "explanation": "Pyruvate oxidation and the citric acid cycle both occur in the mitochondrial matrix."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell organelles",
+    "question": "Which structures help organize the mitotic spindle in an animal cell?",
+    "options": [
+      "ribosomes",
+      "lysosomes",
+      "central vacuoles",
+      "centrioles"
+    ],
+    "correct_index": 3,
+    "explanation": "The centrioles of the centrosome organize microtubules that form the spindle during animal-cell division."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "The main fabric of the plasma membrane is",
+    "options": [
+      "a phospholipid bilayer",
+      "a cell wall of cellulose",
+      "a layer made only of cholesterol",
+      "a sheet of nucleic acids"
+    ],
+    "correct_index": 0,
+    "explanation": "Phospholipids are the most abundant molecules of the membrane, arranged as two layers with the tails inward."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "The phosphate head of a phospholipid is",
+    "options": [
+      "hydrophobic",
+      "hydrophilic",
+      "made of cellulose",
+      "a steroid ring"
+    ],
+    "correct_index": 1,
+    "explanation": "The head carries a charged phosphate group, so it interacts with water."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "The fatty-acid tails of a phospholipid are",
+    "options": [
+      "hydrophilic",
+      "charged phosphate groups",
+      "hydrophobic",
+      "chains of sugar"
+    ],
+    "correct_index": 2,
+    "explanation": "Hydrocarbon tails have no charge and no lasting partial charges, so they avoid water."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "In the bilayer, the phosphate heads face",
+    "options": [
+      "each other in the oily center",
+      "only the nucleus",
+      "only one side of the membrane, never both",
+      "the watery outside and the watery cytoplasm"
+    ],
+    "correct_index": 3,
+    "explanation": "Water is on both faces of the membrane, so the hydrophilic heads point outward on both sides."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "In the bilayer, the fatty-acid tails face",
+    "options": [
+      "inward, away from water",
+      "outward into the water on both sides",
+      "the nucleus only",
+      "the cell wall only"
+    ],
+    "correct_index": 0,
+    "explanation": "Hiding the hydrophobic tails from water is what makes the two layers stand tail to tail."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "Cholesterol in an animal cell membrane",
+    "options": [
+      "replaces phospholipids as the main barrier",
+      "moderates fluidity so the membrane is not too rigid when cold or too fluid when warm",
+      "builds the cellulose cell wall",
+      "copies DNA"
+    ],
+    "correct_index": 1,
+    "explanation": "Cholesterol sits among the tails and buffers fluidity in both directions, which keeps the membrane workable."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "Cholesterol molecules in the membrane sit",
+    "options": [
+      "only outside the cell as a sugar coat",
+      "in the nucleus",
+      "among the hydrophobic tails of the phospholipids",
+      "inside ribosomes"
+    ],
+    "correct_index": 2,
+    "explanation": "The steroid rings are hydrophobic, so cholesterol wedges into the oily interior of the bilayer."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "A phospholipid molecule has",
+    "options": [
+      "three fatty acids and no phosphate, like a triglyceride",
+      "four fused rings",
+      "a chain of amino acids",
+      "two hydrophobic tails and one hydrophilic head"
+    ],
+    "correct_index": 3,
+    "explanation": "Glycerol holds two fatty acids and one phosphate-containing head, which is why the molecule is amphipathic."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "Which part of a phospholipid touches the watery fluid outside the cell?",
+    "options": [
+      "the phosphate head",
+      "the fatty-acid tails",
+      "cholesterol only",
+      "cellulose fibers"
+    ],
+    "correct_index": 0,
+    "explanation": "The hydrophilic head faces the extracellular water, and the tails stay buried inside the bilayer."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "Which part forms the oily interior of the membrane?",
+    "options": [
+      "the phosphate heads",
+      "the fatty-acid tails",
+      "the sugar groups of glycoproteins only",
+      "nucleic acids"
+    ],
+    "correct_index": 1,
+    "explanation": "The tails from both layers meet in the center, making a hydrophobic core."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "The fluid mosaic model says that",
+    "options": [
+      "the membrane is a rigid solid with no movement",
+      "proteins form a cellulose wall outside the bilayer",
+      "phospholipids and many proteins can move sideways in the membrane",
+      "cholesterol replaces every phospholipid"
+    ],
+    "correct_index": 2,
+    "explanation": "The bilayer is a fluid mosaic because lipids and proteins drift laterally rather than being locked in place."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "The main structural molecules of the plasma membrane are",
+    "options": [
+      "cholesterol molecules alone",
+      "cellulose",
+      "proteins with no lipids at all",
+      "phospholipids"
+    ],
+    "correct_index": 3,
+    "explanation": "Proteins and cholesterol are important, but the continuous barrier itself is the phospholipid bilayer."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "At warm temperatures, cholesterol",
+    "options": [
+      "restrains phospholipid movement so the membrane is less fluid",
+      "denatures the cell's DNA",
+      "pumps protons out of the cell",
+      "becomes the hydrophilic head of every lipid"
+    ],
+    "correct_index": 0,
+    "explanation": "When the tails would otherwise move too freely, cholesterol's rings hold neighboring phospholipids in check."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "At cool temperatures, cholesterol",
+    "options": [
+      "freezes the membrane into a solid wall of sugar",
+      "keeps fatty-acid tails from packing tightly, so the membrane stays more fluid",
+      "removes every phospholipid",
+      "turns the membrane into RNA"
+    ],
+    "correct_index": 1,
+    "explanation": "Cholesterol acts as a spacer that prevents the tails from solidifying into a tight gel when the membrane is cold."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "Why do phospholipids form a bilayer in water?",
+    "options": [
+      "The tails are hydrophilic and turn toward the water.",
+      "Cholesterol builds a cell wall around them first.",
+      "The hydrophobic tails hide from water while the hydrophilic heads face the water.",
+      "Peptide bonds link the heads into one protein sheet."
+    ],
+    "correct_index": 2,
+    "explanation": "That arrangement satisfies both parts of an amphipathic lipid at once, so a bilayer forms spontaneously."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "Cell/plasma membrane",
+    "question": "Which molecule wedges between phospholipids and stabilizes membrane fluidity in animal cells?",
+    "options": [
+      "starch",
+      "cellulose",
+      "messenger RNA",
+      "cholesterol"
+    ],
+    "correct_index": 3,
+    "explanation": "Cholesterol is the membrane steroid that sits in the hydrophobic core and moderates fluidity."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "During which stage of transcription does RNA polymerase attach to the promoter?",
+    "options": [
+      "initiation",
+      "elongation",
+      "termination",
+      "translation"
+    ],
+    "correct_index": 0,
+    "explanation": "Initiation is defined by RNA polymerase binding the promoter and starting the RNA chain; elongation comes after that."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Where does RNA polymerase bind to start transcription?",
+    "options": [
+      "a stop codon",
+      "the promoter",
+      "a tRNA anticodon",
+      "the ribosome"
+    ],
+    "correct_index": 1,
+    "explanation": "The promoter is the DNA region that marks the start of a gene and is the binding site for RNA polymerase."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Which enzyme attaches to the promoter during initiation of transcription?",
+    "options": [
+      "DNA polymerase",
+      "ATP synthase",
+      "RNA polymerase",
+      "a ribosome"
+    ],
+    "correct_index": 2,
+    "explanation": "RNA polymerase is the enzyme that reads the DNA template and builds RNA, and it must bind the promoter first."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "The promoter is",
+    "options": [
+      "the RNA sequence that is translated into a protein",
+      "a tRNA that carries methionine",
+      "the place where introns are joined to each other",
+      "the DNA region where RNA polymerase binds to begin transcription"
+    ],
+    "correct_index": 3,
+    "explanation": "A promoter is DNA, not RNA, and transcription starts there when RNA polymerase attaches during initiation."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Which sequences are cut out of the pre-mRNA?",
+    "options": [
+      "introns",
+      "exons",
+      "promoters",
+      "codons that stay in the mature mRNA"
+    ],
+    "correct_index": 0,
+    "explanation": "Introns are intervening sequences; splicing removes them from the pre-mRNA before the mRNA leaves the nucleus."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Which sequences remain in the mature mRNA and are expressed?",
+    "options": [
+      "introns",
+      "exons",
+      "the promoter DNA",
+      "fatty-acid tails"
+    ],
+    "correct_index": 1,
+    "explanation": "Exons are the expressed sequences that are spliced together to form mature mRNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Introns are best described as",
+    "options": [
+      "the expressed sequences that stay in mature mRNA",
+      "the promoters where translation begins",
+      "intervening sequences that are removed from pre-mRNA",
+      "amino acids carried by tRNA"
+    ],
+    "correct_index": 2,
+    "explanation": "The name fits the job: introns intervene between exons and are spliced out of the RNA transcript."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Exons are best described as",
+    "options": [
+      "sequences that are always discarded",
+      "the sugars in the DNA backbone",
+      "stop codons only",
+      "the expressed sequences that are joined to make mature mRNA"
+    ],
+    "correct_index": 3,
+    "explanation": "After introns are removed, the exons are ligated together, and those joined exons are what the ribosome reads."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Splicing of pre-mRNA",
+    "options": [
+      "removes introns and joins exons",
+      "removes exons and joins introns",
+      "copies DNA into another DNA strand",
+      "builds a polypeptide at the ribosome"
+    ],
+    "correct_index": 0,
+    "explanation": "Splicing is the editing step that deletes introns and connects the exons that remain."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "During transcription, adenine on the DNA template strand pairs with which RNA base?",
+    "options": [
+      "thymine",
+      "uracil",
+      "guanine",
+      "adenine"
+    ],
+    "correct_index": 1,
+    "explanation": "RNA has no thymine, so template adenine is paired with uracil in the new RNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "During transcription, thymine on the DNA template strand pairs with which RNA base?",
+    "options": [
+      "uracil",
+      "cytosine",
+      "adenine",
+      "thymine"
+    ],
+    "correct_index": 2,
+    "explanation": "Thymine still pairs with adenine, so a template T is copied as A in the RNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "During transcription, guanine on the DNA template strand pairs with which RNA base?",
+    "options": [
+      "guanine",
+      "adenine",
+      "uracil",
+      "cytosine"
+    ],
+    "correct_index": 3,
+    "explanation": "Guanine pairs with cytosine in RNA just as it does in DNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "During transcription, cytosine on the DNA template strand pairs with which RNA base?",
+    "options": [
+      "guanine",
+      "cytosine",
+      "thymine",
+      "adenine"
+    ],
+    "correct_index": 0,
+    "explanation": "Cytosine pairs with guanine, so a template C is copied as G."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "The DNA template strand, read 3' to 5', is TAC. What is the mRNA written 5' to 3'?",
+    "options": [
+      "ATG",
+      "AUG",
+      "UAC",
+      "TAC"
+    ],
+    "correct_index": 1,
+    "explanation": "RNA is built 5' to 3' complementary to the template: T pairs with A, A pairs with U, and C pairs with G, giving AUG."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "The DNA template strand, read 3' to 5', is GCT. What is the RNA written 5' to 3'?",
+    "options": [
+      "GCU",
+      "CGT",
+      "CGA",
+      "GCT"
+    ],
+    "correct_index": 2,
+    "explanation": "Template G pairs with C, C pairs with G, and T pairs with A, so the RNA is CGA and contains no thymine."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "The DNA template strand, read 3' to 5', is AAA. What is the RNA written 5' to 3'?",
+    "options": [
+      "AAA",
+      "TTT",
+      "AUG",
+      "UUU"
+    ],
+    "correct_index": 3,
+    "explanation": "Each template adenine pairs with uracil, so three adenines become three uracils."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "New RNA is built in which direction?",
+    "options": [
+      "5' to 3'",
+      "3' to 5'",
+      "from the protein back to the DNA",
+      "from an exon toward an intron only"
+    ],
+    "correct_index": 0,
+    "explanation": "RNA polymerase adds nucleotides only to the 3' end of the growing RNA, so the chain grows 5' to 3'."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Transcription of a gene on a chromosome happens in the",
+    "options": [
+      "cytosol at a free ribosome",
+      "nucleus",
+      "Golgi apparatus",
+      "lysosome"
+    ],
+    "correct_index": 1,
+    "explanation": "The chromosome is in the nucleus, and RNA polymerase transcribes it there before the finished mRNA is exported."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Which statement about introns and exons is correct?",
+    "options": [
+      "Exons are removed and introns stay.",
+      "Both introns and exons are removed, leaving only the promoter.",
+      "Introns are removed and exons stay in the mature mRNA.",
+      "Introns are amino acids and exons are sugars."
+    ],
+    "correct_index": 2,
+    "explanation": "Splicing keeps the expressed exons and discards the intervening introns."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "RNA polymerase builds RNA from which building blocks?",
+    "options": [
+      "DNA nucleotides that include thymine",
+      "amino acids",
+      "fatty acids",
+      "RNA nucleotides, including uracil"
+    ],
+    "correct_index": 3,
+    "explanation": "The enzyme assembles ribonucleotides, so the new strand has ribose and uses uracil instead of thymine."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Fill in the blank: RNA polymerase binds the _____ during initiation.",
+    "options": [
+      "promoter",
+      "ribosome",
+      "intron after it has already been removed",
+      "stop codon"
+    ],
+    "correct_index": 0,
+    "explanation": "Binding the promoter is the initiation step that positions RNA polymerase at the start of the gene."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "A mature eukaryotic mRNA contains",
+    "options": [
+      "introns joined together and no exons",
+      "exons, but not the introns that were spliced out",
+      "the promoter DNA in place of a message",
+      "a thymine-containing double helix"
+    ],
+    "correct_index": 1,
+    "explanation": "Processing removes introns, so the message that reaches a ribosome is the joined exons plus the cap and tail."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Which base-pairing rule is used when DNA is transcribed into RNA?",
+    "options": [
+      "A in DNA pairs with T in the RNA, and U is not used",
+      "A pairs with G, and T pairs with C",
+      "A in DNA pairs with U in RNA, T in DNA pairs with A, and G pairs with C",
+      "each DNA base is copied as the identical letter in the RNA"
+    ],
+    "correct_index": 2,
+    "explanation": "Transcription is complementary base pairing, with uracil standing in for thymine opposite adenine."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA transcription",
+    "question": "Which event happens during elongation of transcription, not during initiation?",
+    "options": [
+      "RNA polymerase first attaches to the promoter",
+      "the ribosomal subunits join the mRNA",
+      "a release factor binds a stop codon",
+      "RNA nucleotides are added to the growing RNA strand"
+    ],
+    "correct_index": 3,
+    "explanation": "Elongation is the lengthening of the RNA after RNA polymerase has already bound the promoter in initiation."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "The large and small ribosomal subunits join during which stage of translation?",
+    "options": [
+      "initiation",
+      "elongation, after many amino acids are already joined",
+      "termination, after the protein is released",
+      "transcription of the promoter"
+    ],
+    "correct_index": 0,
+    "explanation": "Initiation is complete when the large subunit joins the small subunit, the mRNA, and the initiator tRNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "When do the two ribosomal subunits come together on the mRNA?",
+    "options": [
+      "during DNA replication",
+      "during initiation",
+      "only after the protein has been released",
+      "while introns are being spliced"
+    ],
+    "correct_index": 1,
+    "explanation": "The subunits assemble at the start codon as translation initiates, and they separate again at termination."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Where does translation occur?",
+    "options": [
+      "in the nucleus on the DNA",
+      "inside the Golgi stack with no ribosome",
+      "at a ribosome in the cytoplasm or on the rough ER",
+      "inside a lysosome"
+    ],
+    "correct_index": 2,
+    "explanation": "Ribosomes in the cytosol and ribosomes bound to the rough ER are the two places mRNA is translated."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "A protein that will be secreted is translated by a ribosome located",
+    "options": [
+      "inside the nucleus",
+      "on the smooth ER, which has no ribosomes",
+      "inside the Golgi lumen with no ribosome",
+      "on the rough ER"
+    ],
+    "correct_index": 3,
+    "explanation": "Signal sequences send the translating ribosome to the rough ER so the new protein enters the secretory pathway."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "A protein that will stay in the cytosol is translated by a ribosome located",
+    "options": [
+      "free in the cytoplasm",
+      "inside the nucleus",
+      "inside a lysosome",
+      "on the smooth ER"
+    ],
+    "correct_index": 0,
+    "explanation": "Free cytosolic ribosomes make proteins that remain in the cytosol, because those proteins lack a signal to enter the ER."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "The function of tRNA is to",
+    "options": [
+      "copy DNA into mRNA",
+      "bring the correct amino acid and match its anticodon to the mRNA codon",
+      "splice out introns",
+      "build the phospholipid bilayer"
+    ],
+    "correct_index": 1,
+    "explanation": "Each tRNA is charged with one amino acid and uses its anticodon to place that amino acid on the matching codon."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "An anticodon is found on",
+    "options": [
+      "the amino acid itself",
+      "DNA polymerase",
+      "tRNA",
+      "cholesterol"
+    ],
+    "correct_index": 2,
+    "explanation": "The anticodon is the three-base loop of a tRNA that base-pairs with a codon on the mRNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "A codon is",
+    "options": [
+      "three amino acids linked together",
+      "the promoter",
+      "three fatty acids on glycerol",
+      "three mRNA bases that specify one amino acid"
+    ],
+    "correct_index": 3,
+    "explanation": "The genetic code is read in nonoverlapping groups of three RNA bases, and each group is a codon."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "In eukaryotes, the start codon AUG codes for",
+    "options": [
+      "methionine",
+      "a stop with no amino acid",
+      "thymine",
+      "glucose"
+    ],
+    "correct_index": 0,
+    "explanation": "AUG is the start signal, and the initiator tRNA brings methionine to that codon."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Which set lists stop codons?",
+    "options": [
+      "AUG, AUU, and AUA",
+      "UAA, UAG, and UGA",
+      "AAA, CCC, and GGG",
+      "TAC, GAT, and ACT"
+    ],
+    "correct_index": 1,
+    "explanation": "UAA, UAG, and UGA do not code for an amino acid; a release factor binds them and translation stops."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Stop codons",
+    "options": [
+      "code for methionine",
+      "are the promoter where RNA polymerase binds",
+      "do not code for an amino acid and end translation",
+      "attach amino acids to tRNA"
+    ],
+    "correct_index": 2,
+    "explanation": "There is no tRNA for a stop codon, so the ribosome releases the finished polypeptide instead of adding another amino acid."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "During elongation of translation",
+    "options": [
+      "the ribosomal subunits first assemble at the start codon",
+      "RNA polymerase binds the promoter",
+      "introns are cut out of pre-mRNA",
+      "amino acids are added one by one to the growing polypeptide"
+    ],
+    "correct_index": 3,
+    "explanation": "Elongation is the repeating cycle that delivers the next amino acid and forms the next peptide bond."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "During termination of translation",
+    "options": [
+      "a release factor binds the stop codon and the finished polypeptide is released",
+      "RNA polymerase binds the promoter",
+      "DNA polymerase copies the gene",
+      "introns are spliced out of the mRNA"
+    ],
+    "correct_index": 0,
+    "explanation": "Termination begins at a stop codon, not at the promoter, and it frees both the protein and the ribosomal subunits."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "The A site of a ribosome is where",
+    "options": [
+      "the empty tRNA leaves",
+      "the next tRNA enters carrying its amino acid",
+      "RNA polymerase binds DNA",
+      "introns are cut out"
+    ],
+    "correct_index": 1,
+    "explanation": "A stands for aminoacyl: the incoming charged tRNA lands in the A site beside the growing chain."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "The P site of a ribosome holds",
+    "options": [
+      "only the exiting empty tRNA",
+      "the promoter",
+      "the tRNA attached to the growing polypeptide",
+      "a free DNA nucleotide"
+    ],
+    "correct_index": 2,
+    "explanation": "P stands for peptidyl: the tRNA in the P site carries the chain that has already been built."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "The E site is where",
+    "options": [
+      "the next amino acid first arrives",
+      "transcription begins",
+      "the start codon is translated into a sugar",
+      "the empty tRNA leaves the ribosome"
+    ],
+    "correct_index": 3,
+    "explanation": "After its amino acid is transferred, the uncharged tRNA moves to the E, or exit, site and dissociates."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Translation converts",
+    "options": [
+      "an mRNA sequence into a polypeptide",
+      "DNA into mRNA",
+      "a protein sequence back into DNA",
+      "fatty acids into starch"
+    ],
+    "correct_index": 0,
+    "explanation": "Transcription makes RNA from DNA; translation is the later step that reads that RNA to build a protein."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Which location is a normal site of translation?",
+    "options": [
+      "the interior of the nucleus on a chromosome",
+      "a ribosome in the cytoplasm",
+      "the interior of the Golgi with no ribosome",
+      "a lysosome"
+    ],
+    "correct_index": 1,
+    "explanation": "Cytosolic ribosomes translate mRNA, and ribosomes on the rough ER do too; the nucleus is for transcription, not translation."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Fill in the blank: The two ribosomal subunits join during _____.",
+    "options": [
+      "elongation of transcription",
+      "intron removal",
+      "initiation",
+      "glycolysis"
+    ],
+    "correct_index": 2,
+    "explanation": "Subunit joining is the hallmark of translation initiation, once the start codon and initiator tRNA are in place."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Fill in the blank: tRNA's job is to carry a matching _____ to the ribosome.",
+    "options": [
+      "fatty acid",
+      "glucose molecule used to build starch",
+      "molecule of RNA polymerase",
+      "amino acid"
+    ],
+    "correct_index": 3,
+    "explanation": "tRNA is the adaptor that delivers one specific amino acid for each codon it recognizes."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "The initiator tRNA carries methionine to which codon?",
+    "options": [
+      "AUG",
+      "UAA",
+      "UAG",
+      "UGA"
+    ],
+    "correct_index": 0,
+    "explanation": "AUG is the start codon that codes for methionine; UAA, UAG, and UGA are stops and bring no amino acid."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Peptide bonds between amino acids form during",
+    "options": [
+      "attachment of RNA polymerase to the promoter",
+      "elongation of translation",
+      "splicing of introns",
+      "DNA replication"
+    ],
+    "correct_index": 1,
+    "explanation": "Each cycle of elongation transfers the growing chain onto the newest amino acid, creating a peptide bond."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "After termination, the ribosomal subunits",
+    "options": [
+      "stay locked on that mRNA forever",
+      "are converted into introns",
+      "separate and can be used again",
+      "enter the nucleus and act as DNA polymerase"
+    ],
+    "correct_index": 2,
+    "explanation": "Release of the polypeptide lets the subunits come apart so they can initiate translation on another mRNA."
+  },
+  {
+    "unit": "Unit 3",
+    "topic": "DNA/RNA translation",
+    "question": "Which statement about where translation happens is correct?",
+    "options": [
+      "Translation happens only inside the nucleus.",
+      "Translation happens only on the smooth ER.",
+      "Translation happens on the promoter before any RNA is made.",
+      "Ribosomes in the cytoplasm and ribosomes on the rough ER both translate mRNA."
+    ],
+    "correct_index": 3,
+    "explanation": "Both free ribosomes and rough-ER ribosomes read mRNA; smooth ER has no ribosomes, and the nucleus is not the site of translation."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "Homeostasis is",
+    "options": [
+      "the maintenance of a stable internal environment",
+      "the copying of DNA before cell division",
+      "the breakdown of every protein",
+      "positive feedback only"
+    ],
+    "correct_index": 0,
+    "explanation": "Homeostasis keeps conditions such as temperature and blood glucose near a set point so cells can keep working."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "Fill in the blank: Sweating when body temperature rises is _____ feedback.",
+    "options": [
+      "positive",
+      "negative",
+      "neutral",
+      "osmotic"
+    ],
+    "correct_index": 1,
+    "explanation": "Sweating removes heat and brings temperature back down, so the response reverses the original change."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "Fill in the blank: Shivering when body temperature falls is _____ feedback.",
+    "options": [
+      "positive",
+      "digestive",
+      "negative",
+      "hydrophobic"
+    ],
+    "correct_index": 2,
+    "explanation": "Shivering makes heat and raises temperature back toward the set point, which is a reversal, so the feedback is negative."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "High blood glucose causes insulin release, and insulin then lowers blood glucose. This is",
+    "options": [
+      "positive feedback",
+      "transcription",
+      "hydrolysis of bone",
+      "negative feedback"
+    ],
+    "correct_index": 3,
+    "explanation": "Insulin opposes the rise in glucose, and a response that opposes the stimulus is negative feedback."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "During labor, oxytocin causes contractions, and those contractions cause more oxytocin release. This is",
+    "options": [
+      "positive feedback",
+      "negative feedback",
+      "osmosis",
+      "denaturation"
+    ],
+    "correct_index": 0,
+    "explanation": "Each contraction increases the stimulus instead of reversing it, so the loop amplifies until the baby is born."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "In blood clotting, activated clotting factors activate still more clotting until a clot seals the break. This is",
+    "options": [
+      "negative feedback",
+      "positive feedback",
+      "simple diffusion",
+      "dehydration synthesis"
+    ],
+    "correct_index": 1,
+    "explanation": "The response adds to the original signal and pushes the process to an endpoint, which is positive feedback."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "Fill in the blank: Feedback that reverses a change and restores the set point is _____ feedback.",
+    "options": [
+      "positive",
+      "ionic",
+      "negative",
+      "haploid"
+    ],
+    "correct_index": 2,
+    "explanation": "Negative feedback subtracts from the change, which is how the body returns to a stable set point."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Homeostasis and feedback",
+    "question": "Fill in the blank: Feedback that amplifies a change until an endpoint is reached is _____ feedback.",
+    "options": [
+      "negative",
+      "saturated",
+      "diploid",
+      "positive"
+    ],
+    "correct_index": 3,
+    "explanation": "Positive feedback reinforces the stimulus, as in labor and clotting, rather than turning it back down."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "DNA is replicated during which part of the cell cycle?",
+    "options": [
+      "S phase of interphase",
+      "prophase",
+      "metaphase",
+      "telophase"
+    ],
+    "correct_index": 0,
+    "explanation": "S stands for synthesis: the cell copies its DNA during S phase, which is part of interphase, before mitosis starts."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Which statement about when DNA is copied is true?",
+    "options": [
+      "DNA is copied during prophase.",
+      "DNA is copied during S phase, before mitosis begins.",
+      "DNA is copied during anaphase as the chromatids separate.",
+      "DNA is copied during cytokinesis."
+    ],
+    "correct_index": 1,
+    "explanation": "Replication is finished before prophase, so each chromosome that appears in mitosis already has two sister chromatids."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "During prophase of mitosis",
+    "options": [
+      "chromosomes line up at the equator",
+      "sister chromatids separate and move apart",
+      "chromosomes condense and become visible, and the spindle begins to form",
+      "the cytoplasm finishes dividing"
+    ],
+    "correct_index": 2,
+    "explanation": "Prophase packages the already-copied DNA into visible chromosomes and starts building the spindle that will move them."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "During prophase, the nuclear envelope",
+    "options": [
+      "reforms around two new nuclei",
+      "copies the DNA",
+      "builds a cell plate",
+      "breaks down"
+    ],
+    "correct_index": 3,
+    "explanation": "The envelope breaks down as mitosis gets underway so the spindle can attach to the chromosomes."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "A cell shows condensed chromosomes and a forming spindle, but the chromosomes have not lined up in the middle. Which phase of mitosis is this?",
+    "options": [
+      "prophase",
+      "metaphase",
+      "anaphase",
+      "telophase"
+    ],
+    "correct_index": 0,
+    "explanation": "Lining up is metaphase, separation is anaphase, and new nuclei are telophase, so condensed chromosomes that are not yet aligned are still in prophase."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "During metaphase of mitosis",
+    "options": [
+      "DNA is replicated",
+      "chromosomes line up at the metaphase plate",
+      "sister chromatids separate",
+      "nuclear envelopes reform"
+    ],
+    "correct_index": 1,
+    "explanation": "Spindle fibers position every chromosome at the cell's equator before the chromatids are pulled apart."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "During anaphase of mitosis",
+    "options": [
+      "homologous chromosomes cross over",
+      "DNA is replicated",
+      "sister chromatids separate and move to opposite poles",
+      "the nuclear envelope breaks down for the first time"
+    ],
+    "correct_index": 2,
+    "explanation": "The centromeres split and the former sister chromatids, now individual chromosomes, are pulled to opposite ends."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "During telophase of mitosis",
+    "options": [
+      "chromosomes first condense and become visible",
+      "chromosomes line up in the middle",
+      "DNA is replicated",
+      "nuclear envelopes reform and the chromosomes begin to uncoil"
+    ],
+    "correct_index": 3,
+    "explanation": "Telophase undoes the visible packaging of prophase: the envelopes return and the chromosomes decondense into chromatin."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Cytokinesis is the division of the",
+    "options": [
+      "cytoplasm",
+      "DNA during S phase",
+      "nuclear envelope during prophase only",
+      "chromosome into amino acids"
+    ],
+    "correct_index": 0,
+    "explanation": "Mitosis divides the duplicated nucleus, and cytokinesis is the separate step that divides the cytoplasm into two cells."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Mitosis of one diploid cell produces",
+    "options": [
+      "four haploid gametes",
+      "two genetically identical diploid cells",
+      "two genetically different haploid cells",
+      "one cell whose DNA was never divided"
+    ],
+    "correct_index": 1,
+    "explanation": "Sister chromatids are copies of each other, so each daughter nucleus gets the same genetic information the parent had."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Sister chromatids are",
+    "options": [
+      "a homologous pair, one from each parent",
+      "two unrelated genes that cross over",
+      "identical copies of one chromosome, held together at the centromere",
+      "the fibers of the spindle"
+    ],
+    "correct_index": 2,
+    "explanation": "They were produced by DNA replication in S phase, so they match until anaphase separates them."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Which list names the parts of interphase in order?",
+    "options": [
+      "prophase, metaphase, anaphase",
+      "S, G1, G2",
+      "G2, S, G1",
+      "G1, S, G2"
+    ],
+    "correct_index": 3,
+    "explanation": "The cell grows in G1, copies DNA in S, and prepares for mitosis in G2, and only then does mitosis begin."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Because DNA was duplicated in S phase, each chromosome at the start of mitosis consists of",
+    "options": [
+      "two sister chromatids",
+      "no chromatids, because replication happens in prophase",
+      "four separate homologous chromosomes from crossing over",
+      "a single unreplicated strand only"
+    ],
+    "correct_index": 0,
+    "explanation": "Replication makes one identical copy, and the original and the copy stay attached as sister chromatids until anaphase."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "In an animal cell, cytokinesis happens by",
+    "options": [
+      "a cell plate",
+      "a cleavage furrow",
+      "crossing over",
+      "binary fission of the nucleus during S phase"
+    ],
+    "correct_index": 1,
+    "explanation": "A ring of actin pinches the animal cell membrane inward, forming the cleavage furrow that separates the two cells."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "In a plant cell, cytokinesis happens by",
+    "options": [
+      "a cleavage furrow like an animal cell",
+      "splitting only the nucleolus",
+      "formation of a cell plate",
+      "a second round of meiosis"
+    ],
+    "correct_index": 2,
+    "explanation": "Vesicles build a new cell wall in the middle of the plant cell, and that cell plate becomes the boundary between the daughters."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Mitosis",
+    "question": "Which event does NOT happen in prophase?",
+    "options": [
+      "chromosomes condensing",
+      "the spindle forming",
+      "the nuclear envelope breaking down",
+      "DNA replication"
+    ],
+    "correct_index": 3,
+    "explanation": "DNA replication already happened in S phase; prophase condenses those chromosomes, builds the spindle, and breaks down the nuclear envelope."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Gametes produced by meiosis are",
+    "options": [
+      "haploid",
+      "diploid",
+      "tetraploid",
+      "genetically identical body cells"
+    ],
+    "correct_index": 0,
+    "explanation": "Meiosis cuts the chromosome number in half, so sperm and egg cells have one set of chromosomes and are haploid."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "A human sperm or egg has how many chromosomes?",
+    "options": [
+      "46",
+      "23",
+      "92",
+      "12"
+    ],
+    "correct_index": 1,
+    "explanation": "Human body cells have 46 chromosomes, and meiosis produces haploid gametes with 23."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "A human skin cell has how many chromosomes?",
+    "options": [
+      "23",
+      "92",
+      "46",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation": "Skin cells are diploid somatic cells with 23 pairs, which is 46 chromosomes, not the haploid gamete number."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Homologous chromosomes pair up and exchange pieces. Which phase is this?",
+    "options": [
+      "prophase II",
+      "metaphase II",
+      "anaphase II",
+      "prophase I"
+    ],
+    "correct_index": 3,
+    "explanation": "Synapsis and crossing over happen when homologs pair during prophase I; they do not pair again in prophase II."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Homologous pairs line up side by side at the cell's equator. Which phase is this?",
+    "options": [
+      "metaphase I",
+      "metaphase II",
+      "anaphase II",
+      "telophase II"
+    ],
+    "correct_index": 0,
+    "explanation": "In metaphase I the paired homologs line up together, whereas metaphase II lines up individual chromosomes single file."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Homologous chromosomes are pulled to opposite poles, and sister chromatids stay together. Which phase is this?",
+    "options": [
+      "anaphase II",
+      "anaphase I",
+      "metaphase II",
+      "prophase II"
+    ],
+    "correct_index": 1,
+    "explanation": "Anaphase I separates homologs, not sisters; the sisters remain attached until anaphase II."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "During the second division, chromosomes line up single file at the equator. Which phase is this?",
+    "options": [
+      "metaphase I",
+      "anaphase I",
+      "metaphase II",
+      "prophase I"
+    ],
+    "correct_index": 2,
+    "explanation": "Single file is the metaphase II arrangement; metaphase I still has homologous pairs side by side."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Sister chromatids finally separate during meiosis. Which phase is this?",
+    "options": [
+      "anaphase I",
+      "metaphase I",
+      "prophase I",
+      "anaphase II"
+    ],
+    "correct_index": 3,
+    "explanation": "Sister chromatids stay together through meiosis I and are pulled apart only in anaphase II."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Meiosis of one diploid cell produces",
+    "options": [
+      "four haploid cells",
+      "two diploid cells",
+      "two haploid cells",
+      "four diploid cells"
+    ],
+    "correct_index": 0,
+    "explanation": "One DNA replication is followed by two divisions, so one starting cell yields four haploid cells."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Crossing over happens during",
+    "options": [
+      "anaphase II",
+      "prophase I",
+      "metaphase II",
+      "cytokinesis"
+    ],
+    "correct_index": 1,
+    "explanation": "Homologs are physically paired only in prophase I, and that is when they exchange matching segments."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "DNA is replicated how many times in preparation for the two divisions of meiosis?",
+    "options": [
+      "twice, once before each division",
+      "four times",
+      "once",
+      "not at all, because gametes copy DNA after fertilization only"
+    ],
+    "correct_index": 2,
+    "explanation": "Replication happens once, before meiosis I, and there is no second S phase between the two divisions, which is why the chromosome number is halved."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Fertilization joins two haploid gametes and restores",
+    "options": [
+      "a haploid zygote",
+      "four times the parent's chromosome number",
+      "a cell with no nucleus",
+      "the diploid chromosome number"
+    ],
+    "correct_index": 3,
+    "explanation": "A haploid sperm plus a haploid egg makes a diploid zygote, returning the species to two chromosome sets."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Haploid means the cell has",
+    "options": [
+      "one set of chromosomes",
+      "two sets of chromosomes",
+      "no DNA",
+      "twice as many sets as a body cell"
+    ],
+    "correct_index": 0,
+    "explanation": "Haploid is n, one set, and diploid body cells are 2n, two sets."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Which cell is haploid?",
+    "options": [
+      "a zygote",
+      "a sperm cell",
+      "a skin cell",
+      "a liver cell"
+    ],
+    "correct_index": 1,
+    "explanation": "Sperm are gametes made by meiosis, so they are haploid, while the zygote and body cells are diploid."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Meiosis I is a reduction division because",
+    "options": [
+      "sister chromatids separate and the cells stay diploid",
+      "DNA is copied a second time between the divisions",
+      "homologous chromosomes separate and each daughter cell gets one set",
+      "the cell doubles its chromosome number"
+    ],
+    "correct_index": 2,
+    "explanation": "Separating homologs, rather than sister chromatids, sends one member of each pair to each cell and cuts the chromosome number in half."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Meiosis",
+    "question": "Which description matches anaphase I rather than anaphase II?",
+    "options": [
+      "Sister chromatids move apart.",
+      "Chromosomes line up single file.",
+      "Crossing over is just beginning.",
+      "Homologs move apart, and sister chromatids remain paired."
+    ],
+    "correct_index": 3,
+    "explanation": "Keeping the sisters together while the homologs leave is the defining movement of anaphase I."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Where does glycolysis occur?",
+    "options": [
+      "cytoplasm",
+      "mitochondrial matrix",
+      "inner mitochondrial membrane",
+      "nucleus"
+    ],
+    "correct_index": 0,
+    "explanation": "The enzymes of glycolysis are in the cytoplasm, and this stage does not require a mitochondrion."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Where does pyruvate oxidation occur?",
+    "options": [
+      "cytoplasm",
+      "mitochondrial matrix",
+      "inner mitochondrial membrane",
+      "nucleus"
+    ],
+    "correct_index": 1,
+    "explanation": "Pyruvate enters the mitochondrion, and the pyruvate dehydrogenase complex converts it to acetyl-CoA in the matrix."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Where does the citric acid cycle occur?",
+    "options": [
+      "cytoplasm",
+      "inner mitochondrial membrane",
+      "mitochondrial matrix",
+      "intermembrane space"
+    ],
+    "correct_index": 2,
+    "explanation": "The reactions of the citric acid cycle take place in the mitochondrial matrix, not in the cytoplasm or the intermembrane space."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Where is the electron transport chain located?",
+    "options": [
+      "cytoplasm",
+      "mitochondrial matrix",
+      "outer mitochondrial membrane",
+      "inner mitochondrial membrane"
+    ],
+    "correct_index": 3,
+    "explanation": "The complexes are embedded in the inner membrane so they can pump protons into the intermembrane space."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Glycolysis converts one glucose molecule into",
+    "options": [
+      "two molecules of pyruvate",
+      "one molecule of acetyl-CoA and no pyruvate",
+      "six molecules of carbon dioxide directly",
+      "two molecules of oxygen"
+    ],
+    "correct_index": 0,
+    "explanation": "The six-carbon sugar is split and rearranged into two three-carbon pyruvate molecules."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "The net ATP yield of glycolysis per glucose is",
+    "options": [
+      "0 ATP",
+      "2 ATP",
+      "4 ATP, with none spent earlier",
+      "about 30 ATP"
+    ],
+    "correct_index": 1,
+    "explanation": "The payoff phase makes 4 ATP, but 2 ATP were spent in the investment phase, so the net gain is 2 ATP."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "How many ATP are spent in the energy-investment phase of glycolysis?",
+    "options": [
+      "0",
+      "4",
+      "2",
+      "32"
+    ],
+    "correct_index": 2,
+    "explanation": "Two ATP phosphorylate the sugar at the start, and that investment is paid back by the 4 ATP made later."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "How many ATP are produced in the payoff phase of glycolysis, before subtracting the investment?",
+    "options": [
+      "2",
+      "0",
+      "30",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation": "Four ATP are made by substrate-level phosphorylation in the payoff phase, and subtracting the 2 that were invested leaves a net of 2."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which statement about oxygen and glycolysis is true?",
+    "options": [
+      "Glycolysis does not require oxygen.",
+      "Glycolysis uses oxygen as its final electron acceptor.",
+      "Glycolysis can run only while the electron transport chain is running.",
+      "Pyruvate is produced in the intermembrane space and only when oxygen is present."
+    ],
+    "correct_index": 0,
+    "explanation": "Glycolysis is anaerobic; oxygen is used later, as the final electron acceptor of the electron transport chain."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "During pyruvate oxidation, each pyruvate is converted into",
+    "options": [
+      "glucose",
+      "acetyl-CoA",
+      "lactate as the normal aerobic product",
+      "oxygen"
+    ],
+    "correct_index": 1,
+    "explanation": "The pyruvate dehydrogenase complex removes one carbon as carbon dioxide and attaches the remaining two-carbon piece to coenzyme A."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which gas is released during pyruvate oxidation?",
+    "options": [
+      "oxygen",
+      "nitrogen",
+      "carbon dioxide",
+      "methane"
+    ],
+    "correct_index": 2,
+    "explanation": "Pyruvate has three carbons and acetyl-CoA has two, so the missing carbon leaves as carbon dioxide."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "How many ATP does pyruvate oxidation produce directly from one pyruvate?",
+    "options": [
+      "2 ATP",
+      "4 ATP",
+      "about 30 ATP",
+      "0 ATP"
+    ],
+    "correct_index": 3,
+    "explanation": "The energy captured in this step is stored in NADH and in acetyl-CoA, not in ATP."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which set lists products of one turn of the citric acid cycle for one acetyl-CoA?",
+    "options": [
+      "carbon dioxide, NADH, FADH2, and ATP",
+      "glucose, oxygen, and starch",
+      "pyruvate, lactate, and DNA",
+      "introns, promoters, and amino acids"
+    ],
+    "correct_index": 0,
+    "explanation": "One turn of the cycle releases two molecules of carbon dioxide and produces three NADH, one FADH2, and one ATP as the acetyl group is oxidized."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "The citric acid cycle is also called the",
+    "options": [
+      "Calvin cycle",
+      "Krebs cycle",
+      "cell cycle",
+      "hydrolysis cycle"
+    ],
+    "correct_index": 1,
+    "explanation": "Krebs cycle and citric acid cycle are two names for the same matrix pathway that oxidizes acetyl-CoA."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which stage uses oxygen as the final electron acceptor?",
+    "options": [
+      "glycolysis",
+      "pyruvate oxidation",
+      "the electron transport chain",
+      "the citric acid cycle"
+    ],
+    "correct_index": 2,
+    "explanation": "At Complex IV, electrons, protons, and oxygen combine to form water, so oxygen is the final acceptor."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Ubiquinone (CoQ) delivers electrons to",
+    "options": [
+      "Complex II",
+      "ATP synthase",
+      "the cytoplasm",
+      "Complex III"
+    ],
+    "correct_index": 3,
+    "explanation": "Electrons from Complex I or Complex II reach ubiquinone, and ubiquinone passes them on to Complex III."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Electrons from NADH enter the electron transport chain at",
+    "options": [
+      "Complex I",
+      "Complex II",
+      "Complex IV",
+      "ATP synthase"
+    ],
+    "correct_index": 0,
+    "explanation": "Complex I is NADH dehydrogenase: it takes the electrons from NADH and then passes them toward ubiquinone."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Electrons from FADH2 enter the electron transport chain at",
+    "options": [
+      "Complex I",
+      "Complex II",
+      "Complex IV",
+      "ATP synthase"
+    ],
+    "correct_index": 1,
+    "explanation": "Complex II is succinate dehydrogenase, and it feeds FADH2's electrons to ubiquinone without pumping protons itself."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Protons pumped by the electron transport chain accumulate in the",
+    "options": [
+      "mitochondrial matrix",
+      "cytosol outside the mitochondrion",
+      "intermembrane space",
+      "nucleus"
+    ],
+    "correct_index": 2,
+    "explanation": "Complexes I, III, and IV move H+ from the matrix out into the intermembrane space, building the gradient."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Protons flowing back through ATP synthase power",
+    "options": [
+      "copying of DNA",
+      "splicing of introns",
+      "breakdown of the outer membrane",
+      "ATP formation"
+    ],
+    "correct_index": 3,
+    "explanation": "The protons flow down their gradient through ATP synthase into the matrix, and that flow drives ATP synthesis."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Protons that pass through ATP synthase re-enter the",
+    "options": [
+      "mitochondrial matrix",
+      "intermembrane space",
+      "nucleus",
+      "extracellular fluid directly"
+    ],
+    "correct_index": 0,
+    "explanation": "The gradient is high in the intermembrane space and low in the matrix, so the return path through ATP synthase ends in the matrix."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Most of the ATP made from one glucose comes from",
+    "options": [
+      "glycolysis alone",
+      "oxidative phosphorylation using the electron transport chain",
+      "pyruvate oxidation",
+      "lactic acid fermentation"
+    ],
+    "correct_index": 1,
+    "explanation": "Glycolysis and the citric acid cycle make only a few ATP directly; the proton gradient at the chain makes the large majority."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "The overall reactants of aerobic cellular respiration are",
+    "options": [
+      "carbon dioxide and water",
+      "ATP and carbon dioxide only",
+      "glucose and oxygen",
+      "pyruvate and nitrogen gas"
+    ],
+    "correct_index": 2,
+    "explanation": "The summary equation uses glucose and oxygen and produces carbon dioxide, water, and ATP."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "The overall products of aerobic cellular respiration include",
+    "options": [
+      "glucose and oxygen",
+      "starch and oxygen",
+      "DNA and introns",
+      "carbon dioxide, water, and ATP"
+    ],
+    "correct_index": 3,
+    "explanation": "Carbon from glucose leaves as carbon dioxide, oxygen becomes water, and the captured energy is ATP."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which stage of cellular respiration happens in the cytoplasm?",
+    "options": [
+      "glycolysis",
+      "the citric acid cycle",
+      "the electron transport chain",
+      "pyruvate oxidation"
+    ],
+    "correct_index": 0,
+    "explanation": "Only glycolysis is cytosolic; pyruvate oxidation and the citric acid cycle are in the matrix, and the chain is in the inner membrane."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which stage releases carbon dioxide as pyruvate becomes acetyl-CoA?",
+    "options": [
+      "glycolysis",
+      "pyruvate oxidation",
+      "the electron transport chain",
+      "ATP synthase"
+    ],
+    "correct_index": 1,
+    "explanation": "Removing one carbon from pyruvate releases carbon dioxide and leaves the two-carbon acetyl group."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Water forms when oxygen accepts electrons during which stage?",
+    "options": [
+      "glycolysis",
+      "the energy-investment phase",
+      "the electron transport chain",
+      "DNA replication"
+    ],
+    "correct_index": 2,
+    "explanation": "Complex IV passes electrons to oxygen, and that oxygen combines with protons to make water."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which choice does NOT release carbon dioxide during cellular respiration?",
+    "options": [
+      "pyruvate oxidation",
+      "the citric acid cycle",
+      "pyruvate oxidation together with the citric acid cycle",
+      "glycolysis"
+    ],
+    "correct_index": 3,
+    "explanation": "Glycolysis splits glucose into pyruvate and releases no carbon dioxide; the CO2 comes later, from pyruvate oxidation and the citric acid cycle."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Which complex of the electron transport chain does NOT pump protons?",
+    "options": [
+      "Complex II",
+      "Complex I",
+      "Complex III",
+      "Complex IV"
+    ],
+    "correct_index": 0,
+    "explanation": "Complex II passes electrons from FADH2 to ubiquinone but does not span the membrane as a proton pump; Complexes I, III, and IV do the pumping."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "Substrate-level phosphorylation makes ATP directly during which stages?",
+    "options": [
+      "only the electron transport chain",
+      "glycolysis and the citric acid cycle",
+      "only pyruvate oxidation",
+      "only lactic acid fermentation after the citric acid cycle"
+    ],
+    "correct_index": 1,
+    "explanation": "An enzyme in those two stages transfers a phosphate directly onto ADP; the chain makes ATP by the proton gradient instead."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "If no oxygen is available, which process can still produce ATP from glucose?",
+    "options": [
+      "the electron transport chain",
+      "pyruvate oxidation in the matrix",
+      "glycolysis, if fermentation regenerates NAD+",
+      "the citric acid cycle"
+    ],
+    "correct_index": 2,
+    "explanation": "Without oxygen the chain stops and NADH cannot be oxidized there, but fermentation recycles NAD+ so glycolysis can keep making its net 2 ATP."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Cellular respiration",
+    "question": "In a human muscle cell that lacks oxygen, the purpose of lactic acid fermentation is to",
+    "options": [
+      "make most of the cell's ATP",
+      "run the citric acid cycle without oxygen",
+      "deliver electrons from CoQ to Complex III",
+      "regenerate NAD+ so glycolysis can continue"
+    ],
+    "correct_index": 3,
+    "explanation": "Fermentation itself adds no ATP; converting pyruvate to lactate oxidizes NADH back to NAD+, and glycolysis needs that NAD+."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "Which statement about enzymes is NOT true?",
+    "options": [
+      "Enzymes are used up in the reaction they catalyze.",
+      "Enzymes lower the activation energy.",
+      "Enzymes are specific for a substrate.",
+      "Enzymes can be denatured."
+    ],
+    "correct_index": 0,
+    "explanation": "Enzymes are not used up. They lower activation energy and are specific, and although extreme heat or pH can denature them, a normal reaction leaves the enzyme ready to work again."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "Enzymes speed up a reaction by",
+    "options": [
+      "raising the activation energy",
+      "lowering the activation energy",
+      "being destroyed so the products gain that energy",
+      "changing into the product and disappearing"
+    ],
+    "correct_index": 1,
+    "explanation": "A lower energy barrier means more molecules can react, and the enzyme is a catalyst rather than a reactant that is consumed."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "After an enzyme catalyzes a reaction, the enzyme",
+    "options": [
+      "is used up and must be rebuilt from the product",
+      "becomes the substrate",
+      "is unchanged and can be used again",
+      "is denatured by every single reaction"
+    ],
+    "correct_index": 2,
+    "explanation": "The active site releases the product and is free to bind another substrate, which is why enzymes are not used up."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "An enzyme acts on a particular substrate because",
+    "options": [
+      "every enzyme binds every molecule in the cell equally",
+      "enzymes are nonspecific solvents",
+      "the enzyme is a lipid that dissolves all proteins",
+      "its active site fits that substrate"
+    ],
+    "correct_index": 3,
+    "explanation": "The shape and chemistry of the active site match one substrate, or a small family of similar ones, which is enzyme specificity."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "Very high heat or an extreme pH can stop an enzyme because the enzyme",
+    "options": [
+      "is denatured and loses its working shape",
+      "is copied into many more enzyme molecules",
+      "gains fatty acids and stays more active forever",
+      "turns into DNA"
+    ],
+    "correct_index": 0,
+    "explanation": "The active site works only while the protein is folded correctly, and extreme heat or pH unfolds it."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "Which description of enzymes is true?",
+    "options": [
+      "They are used up, and they raise activation energy.",
+      "They are specific, they are not used up, and they lower activation energy.",
+      "They work on every substrate, and they cannot be denatured.",
+      "They are a fuel that is destroyed to supply the reaction's energy."
+    ],
+    "correct_index": 1,
+    "explanation": "Specificity, reuse, and a lower activation energy are core properties of enzymes, and the other descriptions contradict those properties."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "The active site of an enzyme is",
+    "options": [
+      "the product after the enzyme has been used up",
+      "a fatty-acid tail of the enzyme",
+      "the region where the substrate binds",
+      "the promoter of the enzyme's gene"
+    ],
+    "correct_index": 2,
+    "explanation": "Substrate binding at the active site is what lets the enzyme hold the reactants and lower the activation energy."
+  },
+  {
+    "unit": "Unit 4",
+    "topic": "Energy and enzymes",
+    "question": "Which condition will denature most enzymes?",
+    "options": [
+      "a moderate temperature near the enzyme's optimum",
+      "a pH near the enzyme's optimum",
+      "using the enzyme in one reaction",
+      "a very high temperature or an extreme pH"
+    ],
+    "correct_index": 3,
+    "explanation": "Optimum temperature and pH keep the fold intact, but extremes disrupt the bonds that hold that fold, and simply catalyzing a reaction does not."
+  }
+]
