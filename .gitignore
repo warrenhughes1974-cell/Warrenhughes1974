@@ -34,3 +34,11 @@ plan_analysis/phase_p3g_quikplan_completeness/blank_mplan_business_review_report
 # Local test sandboxes
 Z_SOURCEFORTESTING/
 **/desktop.ini
+
+# CSO ISWL negative-fund fix tool (no client data, no build output)
+tools/cso_iswl_negfund_fix/build/
+tools/cso_iswl_negfund_fix/dist/
+tools/cso_iswl_negfund_fix/*.spec
+tools/cso_iswl_negfund_fix/out/
+tools/cso_iswl_negfund_fix/**/_negfund_backup_*/
+tools/cso_iswl_negfund_fix/**/negfund_fix_out_*/

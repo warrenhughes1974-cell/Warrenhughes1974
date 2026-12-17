@@ -1,0 +1,6 @@
+build/
+dist/
+*.spec
+out/
+_negfund_backup_*/
+negfund_fix_out_*/

@@ -1,0 +1,5 @@
+policy,group,lifepro_1031_balance,lifepro_fund_date,status_review,expected_status,notes
+1000000001,restarted,-1000.00,20261014,N,22,Fake example. October ends at the signed fund.
+1000000002,premium_only,,,N,22,Fake example. Fund is already right. Credit a missing premium only.
+1000000003,must_not_change,-50.00,,Y,22,Fake example. Already on the negative chain. Do not change.
+1000000004,exclude_status,-10.00,,N,45,Fake example. Status change zeroed the account. Manual review.
